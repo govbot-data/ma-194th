@@ -1,0 +1,127 @@
+{
+  "legislative_session": "194th",
+  "identifier": "S2691",
+  "title": "An Act updating the charter net school spending cap",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "Senate, November 17, 2025 -- The committee on Education, to whom was referred the petitions (accompanied by bill, Senate, No. 378) of Patricia D. Jehlen and James B. Eldridge for legislation relative to the financial impact of charter schools; (accompanied by bill, Senate, No. 389) of Robyn K. Kennedy, Vanna Howard, Michael D. Brady, Jacob R. Oliveira and other members of the General Court for legislation relative to charter school reimbursed by the commonwealth; (accompanied by bill, Senate, No. 393) of Jason M. Lewis for legislation relative to the net school spending cap; (accompanied by bill, Senate, No. 402) of Jason M. Lewis, Robyn K. Kennedy and James B. Eldridge for legislation to change the percentage of a school district's net school spending that can be allocated to charter school tuition,; (accompanied by bill, Senate, No. 414) of Michael O. Moore for legislation relative to local approval for charter schools; (accompanied by bill, Senate, No. 452) of Bruce E. Tarr for legislation relative to ensure the integrity of charter schools; and (accompanied by bill, Senate, No. 2614) (subject to Joint Rule 12) of Joanne M. Comerford for legislation to reform charter school funding in Massachusetts, report the accompanying bill (Senate, No. 2691)."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ma-194th-s2691"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Reported from the committee on Education",
+      "date": "2025-11-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:21Z"
+      }
+    },
+    {
+      "description": "New draft of S378, S389, S393, S402, S414, S452 and S2614",
+      "date": "2025-11-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:21Z"
+      }
+    },
+    {
+      "description": "Bill reported favorably by committee and referred to the committee on Senate Ways and Means",
+      "date": "2025-11-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage-favorable",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "the committee on Senate Ways and Means",
+          "entity_type": "organization",
+          "organization_id": null
+        },
+        {
+          "name": "committee on Senate Ways and Means",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:21Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Joint Committee on Education",
+      "classification": "primary",
+      "entity_type": "organization",
+      "primary": true,
+      "person_id": null,
+      "organization_id": "~{\"name\": \"Joint Committee on Education\"}"
+    },
+    {
+      "name": "Joanne M. Comerford",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Joanne M. Comerford\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Patricia D. Jehlen",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Patricia D. Jehlen\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://malegislature.gov/Bills/194/S2691.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://malegislature.gov/Bills/194/S2691",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ma/government",
+    "name": "Massachusetts",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ma"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T23:17:21Z",
+    "text_extraction_latest_update": "2026-08-08T00:19:50.736907Z"
+  }
+}
