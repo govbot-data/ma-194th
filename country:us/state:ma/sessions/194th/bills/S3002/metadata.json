@@ -1,0 +1,128 @@
+{
+  "legislative_session": "194th",
+  "identifier": "S3002",
+  "title": "Order relative to authorizing the joint committee on Rules of the two branches, acting concurrently to make an investigation and study of certain current Senate documents relative to rules of the two branches, acting concurrently matters",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "Senate, March 9, 2026 -- The committee on Rules of the two branches, acting concurrently, to whom was referred the petitions (accompanied by resolve, Senate, No. 1997) of Paul R. Feeney that provisions be made for an investigation and study by a special commission (including members of the General Court) to evaluate and report on the impact that passage of the People\u2019s Budget would have on Massachusetts; and (accompanied by bill, Senate, No. 2162) of Vincent Dixon, for legislation to provide for the creation of a Massachusetts COVID-19 Memorial, report the accompanying Order  (Senate, No. 3002)."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ma-194th-s3002"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Reported from the committee on Rules of the two branches, acting concurrently\r\n (under JR10)",
+      "date": "2026-03-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:27Z"
+      }
+    },
+    {
+      "description": "Accompanied by S1997 and S2162",
+      "date": "2026-03-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:27Z"
+      }
+    },
+    {
+      "description": "Referred to the committee on Rules of the two branches, acting concurrently",
+      "date": "2026-03-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "the committee on Rules of the two branches, acting concurrently",
+          "entity_type": "organization",
+          "organization_id": null
+        },
+        {
+          "name": "committee on Rules of the two branches, acting concurrently",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:27Z"
+      }
+    },
+    {
+      "description": "Discharged to the committee on Senate Rules",
+      "date": "2026-03-12",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Senate Rules",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:27Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Joint Committee on Rules",
+      "classification": "primary",
+      "entity_type": "organization",
+      "primary": true,
+      "person_id": null,
+      "organization_id": "~{\"name\": \"Joint Committee on Rules\"}"
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://malegislature.gov/Bills/194/S3002.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://malegislature.gov/Bills/194/S3002",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ma/government",
+    "name": "Massachusetts",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ma"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T23:17:27Z",
+    "text_extraction_latest_update": "2026-08-08T00:20:55.360124Z"
+  }
+}

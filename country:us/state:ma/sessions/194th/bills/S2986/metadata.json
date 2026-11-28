@@ -1,0 +1,128 @@
+{
+  "legislative_session": "194th",
+  "identifier": "S2986",
+  "title": "Order relative to authorizing the joint committee on State Administration and Regulatory Oversight to make an investigation and study of certain current Senate documents relative to state administration and regulatory oversight matters.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "Senate, March, 5, 2026 -- The committee on State Administration and Regulatory Oversight, to whom was referred the petitions (accompanied by bill, Senate, No. 2117) of Jean Conway, for legislation to prohibit state funds to be allocated to any agency, school, university, etc. that does research on animals; (accompanied by bill, Senate, No. 2138) of Ryan C. Fattman for legislation to reduce the costs for small businesses; (accompanied by bill, Senate, No. 2140) of Ryan C. Fattman and Bruce E. Tarr for legislation to SAVE tax dollars in the Commonwealth; (accompanied by bill, Senate, No. 2158) of John F. Keenan and Robyn K. Kennedy for legislation relative to municipal light plants to expand protection for other plant services, telecommunications and cable services; (accompanied by bill, Senate, No. 2170) of Paul W. Mark for legislation to update the flag of the commonwealth and the naval and maritime flag; and (accompanied by bill, Senate, No. 2204) of Rebecca L. Rausch for legislation to promote equality and respect in the legislature, report the accompanying Order  (Senate, No. 2986)."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ma-194th-s2986"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Reported from the committee on State Administration and Regulatory Oversight\r\n (under JR10)",
+      "date": "2026-03-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:18Z"
+      }
+    },
+    {
+      "description": "Accompanied by S2117, S2138, S2140, S2158, S2170 and S2204",
+      "date": "2026-03-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:18Z"
+      }
+    },
+    {
+      "description": "Referred to the committee on Rules of the two branches, acting concurrently",
+      "date": "2026-03-05",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "the committee on Rules of the two branches, acting concurrently",
+          "entity_type": "organization",
+          "organization_id": null
+        },
+        {
+          "name": "committee on Rules of the two branches, acting concurrently",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:18Z"
+      }
+    },
+    {
+      "description": "Discharged to the committee on Senate Rules",
+      "date": "2026-03-12",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Senate Rules",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:18Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Joint Committee on State Administration and Regulatory Oversight",
+      "classification": "primary",
+      "entity_type": "organization",
+      "primary": true,
+      "person_id": null,
+      "organization_id": "~{\"name\": \"Joint Committee on State Administration and Regulatory Oversight\"}"
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://malegislature.gov/Bills/194/S2986.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://malegislature.gov/Bills/194/S2986",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ma/government",
+    "name": "Massachusetts",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ma"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T23:17:18Z",
+    "text_extraction_latest_update": "2026-08-08T00:22:51.131765Z"
+  }
+}
