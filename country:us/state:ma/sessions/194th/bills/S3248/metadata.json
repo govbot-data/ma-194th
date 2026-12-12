@@ -52,6 +52,16 @@
       "_processing": {
         "log_file_created": "2026-08-07T17:18:34Z"
       }
+    },
+    {
+      "description": "Hearing scheduled for 11/18/2026 from 01:00 PM-02:00 PM in B-1",
+      "date": "2026-11-06",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:02Z"
+      }
     }
   ],
   "sponsorships": [
@@ -100,7 +110,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-07T17:18:34Z",
+    "logs_latest_update": "2026-12-12T07:43:02Z",
     "text_extraction_latest_update": "2026-08-08T00:14:56.767558Z"
   }
 }

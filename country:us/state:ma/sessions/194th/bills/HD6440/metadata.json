@@ -1,0 +1,76 @@
+{
+  "legislative_session": "194th",
+  "identifier": "HD6440",
+  "title": "Barnstable County Sheriff's office - SDC FTE Report, MAT Report, Programs Report",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "proposed bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "A communication from the Barnstable County Sheriff\u2019s Office (see items 8910-0201, 8901-0202 and 8910-8200 of Section 2 of Chapter 137 of the Acts of 2026) submitting the FTE, Medically Assisted Treatment and Programs and Services reports for fiscal year 2026"
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ma-194th-hd6440"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Placed on file",
+      "date": "2026-11-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:00Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Barnstable County Sheriff",
+      "classification": "primary",
+      "entity_type": "organization",
+      "primary": true,
+      "person_id": null,
+      "organization_id": "~{\"name\": \"Barnstable County Sheriff\"}"
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://malegislature.gov/Bills/194/HD6440.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://malegislature.gov/Bills/194/HD6440",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ma/government",
+    "name": "Massachusetts",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ma"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-12T07:43:00Z"
+  }
+}

@@ -74,7 +74,7 @@
       }
     },
     {
-      "description": "Bill reported favorably by committee and referred to the committee on Senate Rules",
+      "description": "Bill reported favorably by committee as changed and referred to the committee on Senate Rules",
       "date": "2025-07-21",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -83,14 +83,14 @@
       ],
       "related_entities": [
         {
-          "name": "the committee on Senate Rules",
-          "entity_type": "organization",
-          "organization_id": null
-        },
-        {
           "name": "committee on Senate Rules",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"committee on Senate Rules\"}"
+        },
+        {
+          "name": "the committee on Senate Rules",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on Senate Rules\"}"
         }
       ],
       "_processing": {
@@ -160,7 +160,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T23:17:26Z",
+    "logs_latest_update": "2026-12-12T07:42:59Z",
     "text_extraction_latest_update": "2026-08-08T00:27:39.678391Z"
   }
 }

@@ -1,0 +1,105 @@
+{
+  "legislative_session": "194th",
+  "identifier": "H5734",
+  "title": "Stretch and Specialized Code (225 CMR 22.00 and 23.00)",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "A communication from the Department of Energy Resources (see Section 12 of Chapter 25A of the General Laws) submitting proposed amended regulations for 225 CMR 22.00 and 23.00, Massachusetts Stretch Code and Specialized Code for Residential Low-Rise and Commercial, Multi-Family and All Other Construction"
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ma-194th-h5734"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred to the committee on Telecommunications, Utilities and Energy",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "committee on Telecommunications, Utilities and Energy",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"committee on Telecommunications, Utilities and Energy\"}"
+        },
+        {
+          "name": "the committee on Telecommunications, Utilities and Energy",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on Telecommunications, Utilities and Energy\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:01Z"
+      }
+    },
+    {
+      "description": "Senate concurred",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:01Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Department of Energy Resources",
+      "classification": "primary",
+      "entity_type": "organization",
+      "primary": true,
+      "person_id": null,
+      "organization_id": "~{\"name\": \"Department of Energy Resources\"}"
+    }
+  ],
+  "related_bills": [
+    {
+      "identifier": "HD 6619",
+      "legislative_session": "194th",
+      "relation_type": "replaces"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://malegislature.gov/Bills/194/H5734.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://malegislature.gov/Bills/194/H5734",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ma/government",
+    "name": "Massachusetts",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ma"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-12T07:43:01Z"
+  }
+}

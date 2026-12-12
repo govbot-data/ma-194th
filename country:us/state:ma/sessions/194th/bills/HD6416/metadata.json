@@ -1,0 +1,97 @@
+{
+  "legislative_session": "194th",
+  "identifier": "HD6416",
+  "title": "An Act establishing a sick leave bank for Nancy Jean Richard, an employee of the Department of Developmental Services",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "proposed bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "By Representatives Gordon of Bedford and DeCoste of Norwell, a petition (subject to Joint Rule 12) of Kenneth I. Gordon and David F. DeCoste for legislation to establish a sick leave bank for Nancy Jean Richard, an employee of the Department of Developmental Services.  Public Service."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ma-194th-hd6416"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred to the committee on House Rules",
+      "date": "2026-10-26",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "committee on House Rules",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"committee on House Rules\"}"
+        },
+        {
+          "name": "the committee on House Rules",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on House Rules\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:03Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Kenneth I. Gordon",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Kenneth I. Gordon\"}",
+      "organization_id": null
+    },
+    {
+      "name": "David F. DeCoste",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"David F. DeCoste\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://malegislature.gov/Bills/194/HD6416.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://malegislature.gov/Bills/194/HD6416",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ma/government",
+    "name": "Massachusetts",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ma"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-12T07:43:03Z"
+  }
+}

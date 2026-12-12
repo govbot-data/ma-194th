@@ -1,0 +1,182 @@
+{
+  "legislative_session": "194th",
+  "identifier": "S3283",
+  "title": "An Act authorizing the Montague Center Fire District and the Turners Falls Fire District to continue the membership of members John Annear, Lawrence William Peters Jr., David Rehorka, Richard Sawin and Sallie Sawin",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "Senate, October 15, 2026 -- The committee on Public Service to whom was referred the petition (accompanied by bill, Senate, No. 3268) (subject to Joint Rule 12) of Joanne M. Comerford for legislation to authorize the Montague Center Fire District and the Turners Falls Fire District to continue the membership of members John Annear, Lawrence William Peters Jr., David Rehorka, Richard Sawin and Sallie Sawin, report the accompanying bill (Senate, No. 3283)."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ma-194th-s3283"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Reported from the committee on Public Service",
+      "date": "2026-10-15",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:01Z"
+      }
+    },
+    {
+      "description": "New draft of S3268",
+      "date": "2026-10-15",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:01Z"
+      }
+    },
+    {
+      "description": "Bill reported favorably by committee and referred to the committee on Senate Rules",
+      "date": "2026-10-15",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage-favorable",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "committee on Senate Rules",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"committee on Senate Rules\"}"
+        },
+        {
+          "name": "the committee on Senate Rules",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on Senate Rules\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:01Z"
+      }
+    },
+    {
+      "description": "Committee reported that the matter be placed in the Orders of the Day for the next session",
+      "date": "2026-11-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:01Z"
+      }
+    },
+    {
+      "description": "Rules suspended",
+      "date": "2026-11-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:01Z"
+      }
+    },
+    {
+      "description": "Read second and ordered to a third reading",
+      "date": "2026-11-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:01Z"
+      }
+    },
+    {
+      "description": "Taken out of the Orders of the Day",
+      "date": "2026-11-25",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:01Z"
+      }
+    },
+    {
+      "description": "Read third",
+      "date": "2026-11-25",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:01Z"
+      }
+    },
+    {
+      "description": "Bills in the Third Reading new draft substituted, see S3308",
+      "date": "2026-11-25",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:01Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Joint Committee on Public Service",
+      "classification": "primary",
+      "entity_type": "organization",
+      "primary": true,
+      "person_id": null,
+      "organization_id": "~{\"name\": \"Joint Committee on Public Service\"}"
+    },
+    {
+      "name": "Joanne M. Comerford",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Joanne M. Comerford\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://malegislature.gov/Bills/194/S3283.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://malegislature.gov/Bills/194/S3283",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ma/government",
+    "name": "Massachusetts",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ma"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-12T07:43:01Z"
+  }
+}

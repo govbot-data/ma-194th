@@ -1,0 +1,144 @@
+{
+  "legislative_session": "194th",
+  "identifier": "H5681",
+  "title": "An Act relative to the Massachusetts Bay Transportation Authority red line extension",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "By Representative Garballey of Arlington and Senator Friedman, a joint petition (subject to Joint Rule 12) of Sean Garballey, Cindy F. Friedman and David M. Rogers relative to the Massachusetts Bay Transportation Authority red line extension.  Transportation."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ma-194th-h5681"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred to the committee on House Rules",
+      "date": "2026-09-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "committee on House Rules",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"committee on House Rules\"}"
+        },
+        {
+          "name": "the committee on House Rules",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on House Rules\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:00Z"
+      }
+    },
+    {
+      "description": "Reported, referred to the committee on Joint Rules, reported, rules suspended and referred to the committee on Transportation",
+      "date": "2026-09-24",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "committee on Joint Rules, reported, rules suspended and referred to the committee on Transportation",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"committee on Joint Rules, reported, rules suspended and referred to the committee on Transportation\"}"
+        },
+        {
+          "name": "the committee on Joint Rules, reported, rules suspended and referred to the committee on Transportation",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on Joint Rules, reported, rules suspended and referred to the committee on Transportation\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:00Z"
+      }
+    },
+    {
+      "description": "Senate concurred",
+      "date": "2026-09-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:00Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Sean Garballey",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Sean Garballey\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Cindy F. Friedman",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Cindy F. Friedman\"}",
+      "organization_id": null
+    },
+    {
+      "name": "David M. Rogers",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"David M. Rogers\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [
+    {
+      "identifier": "HD 6313",
+      "legislative_session": "194th",
+      "relation_type": "replaces"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://malegislature.gov/Bills/194/H5681.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://malegislature.gov/Bills/194/H5681",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ma/government",
+    "name": "Massachusetts",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ma"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-12T07:43:00Z"
+  }
+}

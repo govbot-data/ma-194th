@@ -1,0 +1,122 @@
+{
+  "legislative_session": "194th",
+  "identifier": "SD4228",
+  "title": "An Act establishing a sick leave bank for Christine Lovett, an employee of the department of conservation and recreation (DCR)",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "proposed bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "By Mr. Driscoll, a petition (accompanied by bill) (subject to Joint Rule 12) of William J. Driscoll, Jr. for legislation to establish a sick leave bank for Christine Lovett, an employee of the department of conservation and recreation (DCR).  Public Service."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ma-194th-sd4228"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred to the committee on Rules of the two branches, acting concurrently",
+      "date": "2026-09-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "committee on Rules of the two branches, acting concurrently",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"committee on Rules of the two branches, acting concurrently\"}"
+        },
+        {
+          "name": "the committee on Rules of the two branches, acting concurrently",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on Rules of the two branches, acting concurrently\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:03Z"
+      }
+    },
+    {
+      "description": "Rules suspended",
+      "date": "2026-10-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:03Z"
+      }
+    },
+    {
+      "description": "Referred to the committee on Public Service",
+      "date": "2026-10-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "committee on Public Service",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"committee on Public Service\"}"
+        },
+        {
+          "name": "the committee on Public Service",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on Public Service\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:03Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "William J. Driscoll, Jr.",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"William J. Driscoll, Jr.\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://malegislature.gov/Bills/194/SD4228.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://malegislature.gov/Bills/194/SD4228",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ma/government",
+    "name": "Massachusetts",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ma"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-12T07:43:03Z"
+  }
+}

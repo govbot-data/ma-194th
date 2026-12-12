@@ -42,6 +42,39 @@
       "_processing": {
         "log_file_created": "2026-08-07T17:18:34Z"
       }
+    },
+    {
+      "description": "Rules suspended",
+      "date": "2026-10-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:56Z"
+      }
+    },
+    {
+      "description": "Referred to the committee on Veterans and Federal Affairs",
+      "date": "2026-10-08",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "committee on Veterans and Federal Affairs",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"committee on Veterans and Federal Affairs\"}"
+        },
+        {
+          "name": "the committee on Veterans and Federal Affairs",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on Veterans and Federal Affairs\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:56Z"
+      }
     }
   ],
   "sponsorships": [
@@ -92,7 +125,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-07T17:18:34Z",
+    "logs_latest_update": "2026-12-12T07:42:56Z",
     "text_extraction_latest_update": "2026-08-08T00:40:51.378292Z"
   }
 }

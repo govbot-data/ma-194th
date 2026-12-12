@@ -86,6 +86,137 @@
       "_processing": {
         "log_file_created": "2026-07-21T23:17:22Z"
       }
+    },
+    {
+      "description": "Committee reported that the matter be placed in the Orders of the Day for the next session",
+      "date": "2026-10-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:03Z"
+      }
+    },
+    {
+      "description": "Rules suspended",
+      "date": "2026-10-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:03Z"
+      }
+    },
+    {
+      "description": "Read second and ordered to a third reading",
+      "date": "2026-10-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:03Z"
+      }
+    },
+    {
+      "description": "Taken out of the Orders of the Day",
+      "date": "2026-11-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:03Z"
+      }
+    },
+    {
+      "description": "Read third",
+      "date": "2026-11-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:03Z"
+      }
+    },
+    {
+      "description": "Bills in the Third Reading report accepted",
+      "date": "2026-11-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:03Z"
+      }
+    },
+    {
+      "description": "Passed to be engrossed",
+      "date": "2026-11-09",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:03Z"
+      }
+    },
+    {
+      "description": "Read; and referred to the committee on House Steering, Policy and Scheduling",
+      "date": "2026-11-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "committee on House Steering, Policy and Scheduling",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"committee on House Steering, Policy and Scheduling\"}"
+        },
+        {
+          "name": "the committee on House Steering, Policy and Scheduling",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on House Steering, Policy and Scheduling\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:03Z"
+      }
+    },
+    {
+      "description": "Committee reported that the matter be placed in the Orders of the Day for the next sitting",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:03Z"
+      }
+    },
+    {
+      "description": "Rules suspended",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:03Z"
+      }
+    },
+    {
+      "description": "Read second and ordered to a third reading",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:03Z"
+      }
     }
   ],
   "sponsorships": [
@@ -142,7 +273,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T23:17:22Z",
+    "logs_latest_update": "2026-12-12T07:43:03Z",
     "text_extraction_latest_update": "2026-08-08T00:37:13.421839Z"
   }
 }

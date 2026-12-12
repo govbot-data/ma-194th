@@ -75,6 +75,46 @@
       "_processing": {
         "log_file_created": "2026-07-21T23:17:26Z"
       }
+    },
+    {
+      "description": "Hearing scheduled for 09/09/2026 from 11:00 AM-04:00 PM in A-1",
+      "date": "2026-08-26",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:59Z"
+      }
+    },
+    {
+      "description": "Hearing rescheduled to 09/09/2026 from 11:00 AM-12:00 PM in A-1   Hearing updated to New End Time",
+      "date": "2026-09-09",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:59Z"
+      }
+    },
+    {
+      "description": "Hearing rescheduled to 09/09/2026 from 11:00 AM-04:00 PM in A-1   Hearing updated to New End Time",
+      "date": "2026-09-09",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:59Z"
+      }
+    },
+    {
+      "description": "Accompanied a study order, see  H5719 (under House Rule 27)",
+      "date": "2026-11-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:59Z"
+      }
     }
   ],
   "sponsorships": [
@@ -123,7 +163,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T23:17:26Z",
+    "logs_latest_update": "2026-12-12T07:42:59Z",
     "text_extraction_latest_update": "2026-08-08T00:24:31.576931Z"
   }
 }

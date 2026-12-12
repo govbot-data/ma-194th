@@ -52,6 +52,26 @@
       "_processing": {
         "log_file_created": "2026-08-07T13:22:09Z"
       }
+    },
+    {
+      "description": "Hearing scheduled for 09/21/2026 from 10:00 AM-05:00 PM in Written Testimony Only",
+      "date": "2026-09-11",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:58Z"
+      }
+    },
+    {
+      "description": "Accompanied a study order, see  H5731 (under House Rule 27)",
+      "date": "2026-11-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:58Z"
+      }
     }
   ],
   "sponsorships": [
@@ -100,7 +120,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-07T13:22:09Z",
+    "logs_latest_update": "2026-12-12T07:42:58Z",
     "text_extraction_latest_update": "2026-08-08T00:17:10.686198Z"
   }
 }

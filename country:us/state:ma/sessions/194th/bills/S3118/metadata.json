@@ -94,6 +94,53 @@
       "_processing": {
         "log_file_created": "2026-08-07T17:18:34Z"
       }
+    },
+    {
+      "description": "Taken out of the Orders of the Day",
+      "date": "2026-10-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:56Z"
+      }
+    },
+    {
+      "description": "Read second, ordered to a third reading, read third (title changed) and passed to be engrossed",
+      "date": "2026-10-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage",
+        "reading-2",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:56Z"
+      }
+    },
+    {
+      "description": "Read; and referred to the committee on House Ways and Means",
+      "date": "2026-10-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "committee on House Ways and Means",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"committee on House Ways and Means\"}"
+        },
+        {
+          "name": "the committee on House Ways and Means",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on House Ways and Means\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:56Z"
+      }
     }
   ],
   "sponsorships": [
@@ -150,7 +197,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-07T17:18:34Z",
+    "logs_latest_update": "2026-12-12T07:42:56Z",
     "text_extraction_latest_update": "2026-08-08T00:33:25.268902Z"
   }
 }

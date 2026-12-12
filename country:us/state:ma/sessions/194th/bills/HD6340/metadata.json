@@ -1,0 +1,89 @@
+{
+  "legislative_session": "194th",
+  "identifier": "HD6340",
+  "title": "An Act designating Three Miles bridge in the town of Ware as the Gilbert St. George-Sorel Memorial bridge",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "proposed bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "By Representative Smola of Warren, a petition (subject to Joint Rule 12) of Todd M. Smola for legislation to designate Three Miles bridge on state highway route 32 in the town of Ware as the Gilbert St. George-Sorel memorial bridge.  Transportation."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ma-194th-hd6340"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred to the committee on House Rules",
+      "date": "2026-09-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "committee on House Rules",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"committee on House Rules\"}"
+        },
+        {
+          "name": "the committee on House Rules",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on House Rules\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:03Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Todd M. Smola",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Todd M. Smola\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://malegislature.gov/Bills/194/HD6340.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://malegislature.gov/Bills/194/HD6340",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ma/government",
+    "name": "Massachusetts",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ma"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-12T07:43:03Z"
+  }
+}

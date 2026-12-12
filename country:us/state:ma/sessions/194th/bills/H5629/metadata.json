@@ -17,45 +17,45 @@
   "actions": [
     {
       "description": "Reported from the committee of conference",
-      "date": "2026-07-31",
+      "date": "2026-07-30",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-07T13:22:09Z"
+        "log_file_created": "2026-12-12T07:43:03Z"
       }
     },
     {
       "description": "Reported on H4646",
-      "date": "2026-07-31",
+      "date": "2026-07-30",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-07T13:22:09Z"
+        "log_file_created": "2026-12-12T07:43:03Z"
       }
     },
     {
       "description": "Referred to the committee on House Steering, Policy and Scheduling",
-      "date": "2026-07-31",
+      "date": "2026-07-30",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
         "referral-committee"
       ],
       "related_entities": [
         {
-          "name": "the committee on House Steering, Policy and Scheduling",
-          "entity_type": "organization",
-          "organization_id": null
-        },
-        {
           "name": "committee on House Steering, Policy and Scheduling",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"committee on House Steering, Policy and Scheduling\"}"
+        },
+        {
+          "name": "the committee on House Steering, Policy and Scheduling",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on House Steering, Policy and Scheduling\"}"
         }
       ],
       "_processing": {
-        "log_file_created": "2026-08-07T13:22:09Z"
+        "log_file_created": "2026-12-12T07:43:03Z"
       }
     },
     {
@@ -120,6 +120,18 @@
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-08-07T13:22:09Z"
+      }
+    },
+    {
+      "description": "Signed by the Governor, Chapter 179 of the Acts of 2026",
+      "date": "2026-08-06",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:03Z"
       }
     }
   ],
@@ -203,7 +215,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-07T13:22:09Z",
+    "logs_latest_update": "2026-12-12T07:43:03Z",
     "text_extraction_latest_update": "2026-08-08T00:27:12.043415Z"
   }
 }

@@ -237,12 +237,14 @@
     },
     {
       "description": "Reported by H5629",
-      "date": "2026-07-31",
+      "date": "2026-07-30",
       "organization_id": "~{\"classification\": \"lower\"}",
-      "classification": [],
+      "classification": [
+        "concurrence"
+      ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-08-07T17:18:34Z"
+        "log_file_created": "2026-12-12T07:43:01Z"
       }
     }
   ],
@@ -318,7 +320,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-07T17:18:34Z",
+    "logs_latest_update": "2026-12-12T07:43:01Z",
     "text_extraction_latest_update": "2026-08-08T00:14:37.773830Z"
   }
 }

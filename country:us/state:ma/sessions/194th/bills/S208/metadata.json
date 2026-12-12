@@ -88,19 +88,7 @@
       }
     },
     {
-      "description": "Committee recommended ought to pass",
-      "date": "2025-11-17",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "committee-passage-favorable"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T23:17:30Z"
-      }
-    },
-    {
-      "description": "Bill reported favorably by committee and referred to the committee on Senate Ways and Means",
+      "description": "Committee recommended ought to pass and referred to the committee on Senate Ways and Means",
       "date": "2025-11-17",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -109,18 +97,18 @@
       ],
       "related_entities": [
         {
-          "name": "the committee on Senate Ways and Means",
-          "entity_type": "organization",
-          "organization_id": null
-        },
-        {
           "name": "committee on Senate Ways and Means",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"committee on Senate Ways and Means\"}"
+        },
+        {
+          "name": "the committee on Senate Ways and Means",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on Senate Ways and Means\"}"
         }
       ],
       "_processing": {
-        "log_file_created": "2026-07-21T23:17:30Z"
+        "log_file_created": "2026-12-12T07:43:01Z"
       }
     }
   ],
@@ -178,7 +166,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T23:17:30Z",
+    "logs_latest_update": "2026-12-12T07:43:01Z",
     "text_extraction_latest_update": "2026-08-08T00:27:04.105999Z"
   }
 }

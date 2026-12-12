@@ -41,6 +41,29 @@
       "_processing": {
         "log_file_created": "2026-08-07T17:18:34Z"
       }
+    },
+    {
+      "description": "Read; and referred to the committee on House Ways and Means",
+      "date": "2026-08-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "committee on House Ways and Means",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"committee on House Ways and Means\"}"
+        },
+        {
+          "name": "the committee on House Ways and Means",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on House Ways and Means\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:57Z"
+      }
     }
   ],
   "sponsorships": [
@@ -99,7 +122,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-07T17:18:34Z",
+    "logs_latest_update": "2026-12-12T07:42:57Z",
     "text_extraction_latest_update": "2026-08-08T00:14:24.371854Z"
   }
 }

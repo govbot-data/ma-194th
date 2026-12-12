@@ -112,6 +112,16 @@
       "_processing": {
         "log_file_created": "2026-07-21T23:17:13Z"
       }
+    },
+    {
+      "description": "Accompanied a new draft, see S3232",
+      "date": "2026-08-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:59Z"
+      }
     }
   ],
   "sponsorships": [
@@ -168,7 +178,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T23:17:13Z",
+    "logs_latest_update": "2026-12-12T07:42:59Z",
     "text_extraction_latest_update": "2026-08-08T00:27:39.613122Z"
   }
 }

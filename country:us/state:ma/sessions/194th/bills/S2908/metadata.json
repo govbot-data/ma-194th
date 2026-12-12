@@ -122,39 +122,16 @@
       }
     },
     {
-      "description": "Read third (title changed)",
+      "description": "Read third (title changed), amended and passed to be engrossed",
       "date": "2026-06-08",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
+        "passage",
         "reading-3"
       ],
       "related_entities": [],
       "_processing": {
-        "log_file_created": "2026-07-21T23:17:30Z"
-      }
-    },
-    {
-      "description": "Amended (Rausch) adopted",
-      "date": "2026-06-08",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "amendment-passage"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T23:17:30Z"
-      }
-    },
-    {
-      "description": "Passed to be engrossed",
-      "date": "2026-06-08",
-      "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [
-        "passage"
-      ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T23:17:30Z"
+        "log_file_created": "2026-12-12T07:43:04Z"
       }
     },
     {
@@ -328,7 +305,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T23:17:30Z",
+    "logs_latest_update": "2026-12-12T07:43:04Z",
     "text_extraction_latest_update": "2026-08-08T00:24:31.534181Z"
   }
 }

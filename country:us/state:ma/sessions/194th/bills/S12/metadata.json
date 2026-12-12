@@ -132,6 +132,16 @@
       "_processing": {
         "log_file_created": "2026-07-21T23:17:27Z"
       }
+    },
+    {
+      "description": "Joint session held and dissolved",
+      "date": "2026-10-28",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:58Z"
+      }
     }
   ],
   "sponsorships": [
@@ -196,7 +206,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T23:17:27Z",
+    "logs_latest_update": "2026-12-12T07:42:58Z",
     "text_extraction_latest_update": "2026-08-08T03:11:15.743117Z"
   }
 }

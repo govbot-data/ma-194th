@@ -10,7 +10,7 @@
   "abstracts": [
     {
       "note": "summary",
-      "abstract": "By Mrs. Dooner and Mr. Orrall of Lakeville, a joint petition (accompanied by bill, Senate, No. 3042) (subject to Joint Rule 12) of Kelly A. Dooner and Norman J. Orrall (with approval of the mayor and city council) for legislation to authorize the state board of retirement to grant creditable service to Joseph D. Ryan.  Public Service.  [Local Approval Received.]"
+      "abstract": "By Mrs. Dooner and Mr. Orrall of Lakeville, a joint petition (accompanied by bill, Senate, No. 3042) (subject to Joint Rule 12) of Kelly A. Dooner and Norman J. Orrall (with approval of the mayor and city council) for legislation to authorize the state board of retirement to grant creditable service to Joseph D. Ryan.  Public Service.  [Local approval received.]"
     }
   ],
   "other_titles": [],
@@ -41,6 +41,59 @@
       ],
       "_processing": {
         "log_file_created": "2026-07-21T23:17:19Z"
+      }
+    },
+    {
+      "description": "Rules suspended",
+      "date": "2026-10-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:57Z"
+      }
+    },
+    {
+      "description": "Referred to the committee on Public Service",
+      "date": "2026-10-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "committee on Public Service",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"committee on Public Service\"}"
+        },
+        {
+          "name": "the committee on Public Service",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on Public Service\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:57Z"
+      }
+    },
+    {
+      "description": "House concurred",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:57Z"
+      }
+    },
+    {
+      "description": "Hearing scheduled for 12/10/2026 from 09:00 AM-05:00 PM in Written Testimony Only",
+      "date": "2026-12-04",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:57Z"
       }
     }
   ],
@@ -114,7 +167,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T23:17:19Z",
+    "logs_latest_update": "2026-12-12T07:42:57Z",
     "text_extraction_latest_update": "2026-08-08T00:14:53.916735Z"
   }
 }

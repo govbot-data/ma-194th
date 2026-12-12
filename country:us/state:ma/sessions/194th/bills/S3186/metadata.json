@@ -85,6 +85,60 @@
       "_processing": {
         "log_file_created": "2026-07-26T16:36:38Z"
       }
+    },
+    {
+      "description": "Hearing scheduled for 09/15/2026 from 01:00 PM-05:00 PM in A-2",
+      "date": "2026-09-04",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:00Z"
+      }
+    },
+    {
+      "description": "Hearing rescheduled to 09/15/2026 from 01:00 PM-02:00 PM in A-2                                                                                                                                                                                     Hearing updated to New End Time",
+      "date": "2026-09-15",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:00Z"
+      }
+    },
+    {
+      "description": "Reporting date extended to Tuesday November 3, 2026",
+      "date": "2026-09-21",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:00Z"
+      }
+    },
+    {
+      "description": "Bill reported favorably by committee and referred to the committee on Senate Ways and Means",
+      "date": "2026-10-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage-favorable",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "committee on Senate Ways and Means",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"committee on Senate Ways and Means\"}"
+        },
+        {
+          "name": "the committee on Senate Ways and Means",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on Senate Ways and Means\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:00Z"
+      }
     }
   ],
   "sponsorships": [
@@ -141,7 +195,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-26T16:36:38Z",
+    "logs_latest_update": "2026-12-12T07:43:00Z",
     "text_extraction_latest_update": "2026-08-08T00:27:21.514039Z"
   }
 }

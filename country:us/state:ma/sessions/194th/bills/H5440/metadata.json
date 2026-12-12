@@ -100,6 +100,86 @@
       "_processing": {
         "log_file_created": "2026-07-21T23:17:31Z"
       }
+    },
+    {
+      "description": "Committee recommended ought to pass",
+      "date": "2026-08-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:02Z"
+      }
+    },
+    {
+      "description": "Rules suspended, read second, ordered to a third reading, read third (title changed) and passed to be engrossed",
+      "date": "2026-08-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage",
+        "reading-2",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:02Z"
+      }
+    },
+    {
+      "description": "Emergency preamble adopted",
+      "date": "2026-08-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:02Z"
+      }
+    },
+    {
+      "description": "Emergency preamble adopted",
+      "date": "2026-08-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:02Z"
+      }
+    },
+    {
+      "description": "Enacted",
+      "date": "2026-08-20",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:02Z"
+      }
+    },
+    {
+      "description": "Enacted and laid before the Governor",
+      "date": "2026-08-20",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:02Z"
+      }
+    },
+    {
+      "description": "Signed by the , Chapter 196 of the Acts of 2026",
+      "date": "2026-08-26",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:02Z"
+      }
     }
   ],
   "sponsorships": [
@@ -158,7 +238,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T23:17:31Z",
+    "logs_latest_update": "2026-12-12T07:43:02Z",
     "text_extraction_latest_update": "2026-08-08T00:25:15.007192Z"
   }
 }

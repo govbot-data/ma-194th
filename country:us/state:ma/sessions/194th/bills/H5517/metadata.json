@@ -95,6 +95,16 @@
       "_processing": {
         "log_file_created": "2026-07-21T23:17:31Z"
       }
+    },
+    {
+      "description": "Accompanied a study order, see  H5672 (under House Rule 27)",
+      "date": "2026-09-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:00Z"
+      }
     }
   ],
   "sponsorships": [
@@ -143,7 +153,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T23:17:31Z",
+    "logs_latest_update": "2026-12-12T07:43:00Z",
     "text_extraction_latest_update": "2026-08-08T00:35:35.045741Z"
   }
 }

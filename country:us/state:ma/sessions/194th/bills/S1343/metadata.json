@@ -82,6 +82,16 @@
       "_processing": {
         "log_file_created": "2026-07-21T23:17:25Z"
       }
+    },
+    {
+      "description": "Accompanied a study order (under JR10), see S3256",
+      "date": "2026-08-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:56Z"
+      }
     }
   ],
   "sponsorships": [
@@ -258,7 +268,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T23:17:25Z",
+    "logs_latest_update": "2026-12-12T07:42:56Z",
     "text_extraction_latest_update": "2026-08-08T00:24:47.843712Z"
   }
 }

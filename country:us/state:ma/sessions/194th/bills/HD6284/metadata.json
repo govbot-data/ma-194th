@@ -7,14 +7,43 @@
     "proposed bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "By Representative Puppolo of Springfield, a petition (subject to Joint Rule 12) of Angelo J. Puppolo, Jr., Orlando Ramos and Zaida Govan  relative to large vacant commercial properties in cities and towns.  Municipalities and Regional Government."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-ma-194th-hd6284"
     }
   ],
-  "actions": [],
+  "actions": [
+    {
+      "description": "Referred to the committee on House Rules",
+      "date": "2026-08-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "committee on House Rules",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"committee on House Rules\"}"
+        },
+        {
+          "name": "the committee on House Rules",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on House Rules\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:59Z"
+      }
+    }
+  ],
   "sponsorships": [
     {
       "name": "Angelo J. Puppolo, Jr.",
@@ -33,11 +62,11 @@
       "organization_id": null
     },
     {
-      "name": "Zaida Govan Springfield City Councillor Ward 8",
+      "name": "Zaida Govan",
       "classification": "cosponsor",
       "entity_type": "person",
       "primary": false,
-      "person_id": "~{\"name\": \"Zaida Govan Springfield City Councillor Ward 8\"}",
+      "person_id": "~{\"name\": \"Zaida Govan\"}",
       "organization_id": null
     }
   ],
@@ -71,7 +100,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-07T13:22:09Z",
+    "logs_latest_update": "2026-12-12T07:42:59Z",
     "text_extraction_latest_update": "2026-08-08T00:22:51.048966Z"
   }
 }

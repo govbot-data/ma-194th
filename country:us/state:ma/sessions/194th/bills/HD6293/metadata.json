@@ -7,14 +7,43 @@
     "proposed bill"
   ],
   "subject": [],
-  "abstracts": [],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "By Representative Uyterhoeven of Somerville, a petition (subject to Joint Rule 12) of Erika Uyterhoeven for legislation to regulate artificial intelligence.  Advanced Information Technology, the Internet and Cybersecurity."
+    }
+  ],
   "other_titles": [],
   "other_identifiers": [
     {
       "identifier": "ocd-bill-ma-194th-hd6293"
     }
   ],
-  "actions": [],
+  "actions": [
+    {
+      "description": "Referred to the committee on House Rules",
+      "date": "2026-08-13",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "committee on House Rules",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"committee on House Rules\"}"
+        },
+        {
+          "name": "the committee on House Rules",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on House Rules\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:04Z"
+      }
+    }
+  ],
   "sponsorships": [
     {
       "name": "Erika Uyterhoeven",
@@ -55,7 +84,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-07T13:22:09Z",
+    "logs_latest_update": "2026-12-12T07:43:04Z",
     "text_extraction_latest_update": "2026-08-08T00:23:58.800802Z"
   }
 }

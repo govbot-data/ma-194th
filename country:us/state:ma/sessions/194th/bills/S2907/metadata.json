@@ -145,6 +145,30 @@
       "_processing": {
         "log_file_created": "2026-07-27T21:24:05Z"
       }
+    },
+    {
+      "description": "Bill reported favorably by committee and referred to the committee on Senate Ways and Means",
+      "date": "2026-08-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage-favorable",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "committee on Senate Ways and Means",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"committee on Senate Ways and Means\"}"
+        },
+        {
+          "name": "the committee on Senate Ways and Means",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on Senate Ways and Means\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:02Z"
+      }
     }
   ],
   "sponsorships": [
@@ -193,7 +217,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-27T21:24:05Z",
+    "logs_latest_update": "2026-12-12T07:43:02Z",
     "text_extraction_latest_update": "2026-08-08T00:23:11.094400Z"
   }
 }

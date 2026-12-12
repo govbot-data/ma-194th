@@ -118,6 +118,32 @@
       "_processing": {
         "log_file_created": "2026-07-28T10:16:59Z"
       }
+    },
+    {
+      "description": "Read third and passed to be engrossed",
+      "date": "2026-08-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:56Z"
+      }
+    },
+    {
+      "description": "Read, rules suspended, read second and ordered to a third reading",
+      "date": "2026-08-31",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:56Z"
+      }
     }
   ],
   "sponsorships": [
@@ -137,7 +163,19 @@
       "relation_type": "replaces"
     }
   ],
-  "versions": [],
+  "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://malegislature.gov/Bills/194/H5476.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
   "documents": [],
   "citations": [],
   "sources": [
@@ -154,7 +192,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-28T10:16:59Z",
+    "logs_latest_update": "2026-12-12T07:42:56Z",
     "text_extraction_latest_update": "2026-08-10T13:29:02.799823Z"
   }
 }

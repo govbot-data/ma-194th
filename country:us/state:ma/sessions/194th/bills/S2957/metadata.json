@@ -96,6 +96,20 @@
       "_processing": {
         "log_file_created": "2026-07-21T23:17:20Z"
       }
+    },
+    {
+      "description": "Read third, amended by substitution of a new text (H5665) and passed to be engrossed",
+      "date": "2026-09-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage",
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:59Z"
+      }
     }
   ],
   "sponsorships": [
@@ -138,7 +152,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T23:17:20Z",
+    "logs_latest_update": "2026-12-12T07:42:59Z",
     "text_extraction_latest_update": "2026-08-08T00:14:16.495465Z"
   }
 }

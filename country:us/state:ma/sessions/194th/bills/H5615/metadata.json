@@ -77,6 +77,19 @@
       "_processing": {
         "log_file_created": "2026-08-07T13:22:09Z"
       }
+    },
+    {
+      "description": "Read, rules suspended, read second and ordered to a third reading",
+      "date": "2026-10-01",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:02Z"
+      }
     }
   ],
   "sponsorships": [
@@ -135,7 +148,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-08-07T13:22:09Z",
+    "logs_latest_update": "2026-12-12T07:43:02Z",
     "text_extraction_latest_update": "2026-08-08T00:16:38.267703Z"
   }
 }

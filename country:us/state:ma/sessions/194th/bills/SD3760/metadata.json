@@ -42,6 +42,39 @@
       "_processing": {
         "log_file_created": "2026-07-21T23:17:26Z"
       }
+    },
+    {
+      "description": "Rules suspended",
+      "date": "2026-09-24",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:02Z"
+      }
+    },
+    {
+      "description": "Referred to the committee on Transportation",
+      "date": "2026-09-24",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "committee on Transportation",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"committee on Transportation\"}"
+        },
+        {
+          "name": "the committee on Transportation",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on Transportation\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:02Z"
+      }
     }
   ],
   "sponsorships": [
@@ -92,7 +125,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T23:17:26Z",
+    "logs_latest_update": "2026-12-12T07:43:02Z",
     "text_extraction_latest_update": "2026-08-08T00:25:15.143618Z"
   }
 }

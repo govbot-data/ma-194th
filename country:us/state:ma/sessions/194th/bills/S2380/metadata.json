@@ -82,6 +82,30 @@
       "_processing": {
         "log_file_created": "2026-07-21T23:17:20Z"
       }
+    },
+    {
+      "description": "Bill reported favorably by committee and referred to the committee on Senate Rules",
+      "date": "2026-08-13",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage-favorable",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "committee on Senate Rules",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"committee on Senate Rules\"}"
+        },
+        {
+          "name": "the committee on Senate Rules",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on Senate Rules\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:56Z"
+      }
     }
   ],
   "sponsorships": [
@@ -130,7 +154,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T23:17:20Z",
+    "logs_latest_update": "2026-12-12T07:42:56Z",
     "text_extraction_latest_update": "2026-08-08T00:21:37.630106Z"
   }
 }

@@ -21,7 +21,7 @@
   ],
   "actions": [
     {
-      "description": "Reported from the committee on Bills in the Third Reading",
+      "description": "Reported from the committee on Senate Bills in the Third Reading",
       "date": "2026-06-25",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
@@ -116,6 +116,55 @@
       "_processing": {
         "log_file_created": "2026-07-28T10:16:59Z"
       }
+    },
+    {
+      "description": "Read third and passed to be engrossed",
+      "date": "2026-08-24",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:04Z"
+      }
+    },
+    {
+      "description": "Enacted",
+      "date": "2026-08-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:04Z"
+      }
+    },
+    {
+      "description": "Enacted and laid before the Governor",
+      "date": "2026-08-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:04Z"
+      }
+    },
+    {
+      "description": "Signed by the Governor, Chapter 205 of the Acts of 2026",
+      "date": "2026-09-04",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:43:04Z"
+      }
     }
   ],
   "sponsorships": [
@@ -166,7 +215,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-28T10:16:59Z",
+    "logs_latest_update": "2026-12-12T07:43:04Z",
     "text_extraction_latest_update": "2026-08-08T00:25:15.015965Z"
   }
 }

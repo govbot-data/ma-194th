@@ -89,7 +89,7 @@
     },
     {
       "description": "Committee recommended ought to pass and referred to the committee on Senate Ways and Means",
-      "date": "2026-02-06",
+      "date": "2026-02-09",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "committee-passage-favorable",
@@ -97,18 +97,18 @@
       ],
       "related_entities": [
         {
-          "name": "the committee on Senate Ways and Means",
-          "entity_type": "organization",
-          "organization_id": null
-        },
-        {
           "name": "committee on Senate Ways and Means",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"committee on Senate Ways and Means\"}"
+        },
+        {
+          "name": "the committee on Senate Ways and Means",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on Senate Ways and Means\"}"
         }
       ],
       "_processing": {
-        "log_file_created": "2026-07-21T23:17:15Z"
+        "log_file_created": "2026-12-12T07:42:58Z"
       }
     }
   ],
@@ -206,7 +206,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T23:17:15Z",
+    "logs_latest_update": "2026-12-12T07:42:58Z",
     "text_extraction_latest_update": "2026-08-08T00:18:45.071294Z"
   }
 }

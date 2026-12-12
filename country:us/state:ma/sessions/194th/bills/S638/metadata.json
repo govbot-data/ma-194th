@@ -64,7 +64,7 @@
       }
     },
     {
-      "description": "Bill reported favorably by committee and referred to the committee on Rules of the two branches, acting concurrently",
+      "description": "Resolve reported favorably by committee and referred to the committee on Rules of the two branches, acting concurrently",
       "date": "2025-08-11",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -73,14 +73,14 @@
       ],
       "related_entities": [
         {
-          "name": "the committee on Rules of the two branches, acting concurrently",
-          "entity_type": "organization",
-          "organization_id": null
-        },
-        {
           "name": "committee on Rules of the two branches, acting concurrently",
           "entity_type": "organization",
-          "organization_id": null
+          "organization_id": "~{\"name\": \"committee on Rules of the two branches, acting concurrently\"}"
+        },
+        {
+          "name": "the committee on Rules of the two branches, acting concurrently",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on Rules of the two branches, acting concurrently\"}"
         }
       ],
       "_processing": {
@@ -174,7 +174,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T23:17:22Z",
+    "logs_latest_update": "2026-12-12T07:42:56Z",
     "text_extraction_latest_update": "2026-08-08T00:26:05.621025Z"
   }
 }

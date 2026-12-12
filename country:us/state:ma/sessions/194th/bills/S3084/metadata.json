@@ -86,6 +86,38 @@
       "_processing": {
         "log_file_created": "2026-07-26T16:36:38Z"
       }
+    },
+    {
+      "description": "Taken out of the Orders of the Day",
+      "date": "2026-10-22",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:58Z"
+      }
+    },
+    {
+      "description": "Read third",
+      "date": "2026-10-22",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:58Z"
+      }
+    },
+    {
+      "description": "New draft substituted (Driscoll), see S3287",
+      "date": "2026-10-22",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-12T07:42:58Z"
+      }
     }
   ],
   "sponsorships": [
@@ -134,7 +166,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-26T16:36:38Z",
+    "logs_latest_update": "2026-12-12T07:42:58Z",
     "text_extraction_latest_update": "2026-08-08T00:24:56.826193Z"
   }
 }
