@@ -1,0 +1,166 @@
+{
+  "legislative_session": "194th",
+  "identifier": "H1246",
+  "title": "An Act establishing a public health option",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "By Representative Lewis of Framingham, a petition (accompanied by bill, House, No. 1246) of Jack Patrick Lewis that the Commonwealth Connector Authority provide for a public health insurance option.  Financial Services."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ma-194th-h1246"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred to the committee on Financial Services",
+      "date": "2025-02-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "committee on Financial Services",
+          "entity_type": "organization",
+          "organization_id": null
+        },
+        {
+          "name": "the committee on Financial Services",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:12Z"
+      }
+    },
+    {
+      "description": "Senate concurred",
+      "date": "2025-02-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:12Z"
+      }
+    },
+    {
+      "description": "Hearing scheduled for 10/01/2025 from 10:30 AM-01:00 PM in B-2",
+      "date": "2025-09-19",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:12Z"
+      }
+    },
+    {
+      "description": "Hearing rescheduled to 10/01/2025 from 10:30 AM-01:00 PM in A-1                                                                                                                  and Virtual Hearing location changed",
+      "date": "2025-09-25",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:12Z"
+      }
+    },
+    {
+      "description": "Hearing rescheduled to 10/01/2025 from 10:30 AM-01:00 PM in B-1                                           and Virtual Hearing location changed",
+      "date": "2025-09-29",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:12Z"
+      }
+    },
+    {
+      "description": "Hearing rescheduled to 10/01/2025 from 10:30 AM-11:20 PM in B-1                                            and Virtual Hearing updated to New End Time",
+      "date": "2025-10-01",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:12Z"
+      }
+    },
+    {
+      "description": "Hearing scheduled for 10/01/2025 from 10:30 AM-01:00 PM in B-1",
+      "date": "2025-10-01",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:12Z"
+      }
+    },
+    {
+      "description": "Accompanied a study order, see H5223",
+      "date": "2026-03-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:12Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Jack Patrick Lewis",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jack Patrick Lewis\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [
+    {
+      "identifier": "HD 3642",
+      "legislative_session": "194th",
+      "relation_type": "replaces"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://malegislature.gov/Bills/194/H1246.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://malegislature.gov/Bills/194/H1246",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ma/government",
+    "name": "Massachusetts",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ma"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T23:17:27Z",
+    "text_extraction_latest_update": "2026-08-08T00:16:44.593942Z"
+  }
+}

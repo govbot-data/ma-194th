@@ -1,0 +1,77 @@
+{
+  "legislative_session": "194th",
+  "identifier": "H5650",
+  "title": "Amendment H.5650",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "Text on an amendment, offered by Mr. Walsh of Peabody, to the Senate Bill authorizing the town of Topsfield to convert 4 licenses for sale of wine and malt beverages not to be drunk on the premises to 4 licenses for the sale of all alcoholic beverages not to be drunk on the premises and to prohibit the sale of alcoholic beverages in the containers less than 200 milliliters (Senate, No. 2526).  August 6, 2026."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ma-194th-h5650"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Text of an amendment, see S2526",
+      "date": "2026-08-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-08-07T13:22:09Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Thomas P. Walsh",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Thomas P. Walsh\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://malegislature.gov/Bills/194/H5650.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://malegislature.gov/Bills/194/H5650",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ma/government",
+    "name": "Massachusetts",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ma"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-08-07T13:22:09Z",
+    "text_extraction_latest_update": "2026-08-08T00:33:37.498458Z"
+  }
+}

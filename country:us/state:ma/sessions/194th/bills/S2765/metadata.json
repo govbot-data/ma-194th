@@ -1,0 +1,129 @@
+{
+  "legislative_session": "194th",
+  "identifier": "S2765",
+  "title": "Order relative to authorizing the joint committee on Housing, to make an investigation and study of certain current Senate documents relative to housing matters.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "Senate, December 4, 2025 -- The committee on Housing, to whom was referred the petitions (accompanied by bill, Senate, No. 972) of Kelly A. Dooner for legislation to establish emergency shelter priorities; (accompanied by bill, Senate, No. 973) of Kelly A. Dooner for legislation to prohibit any financial incentives for landlords providing emergency housing for nonresident migrants; (accompanied by bill, Senate, No. 974) of Kelly A. Dooner for legislation to establish liability coverage for facilities lodging individuals in the emergency shelter program; (accompanied by bill, Senate, No. 975) of Kelly A. Dooner for legislation to establish residency requirements for emergency housing assistance; (accompanied by bill, Senate, No. 976) of Kelly A. Dooner for legislation to enhance security in emergency housing programs; (accompanied by bill, Senate, No. 977) of Peter J. Durant, Joseph D. McKenna, Donald R. Berthiaume, Jr., James C. Arena-DeRosa and others for legislation relative to CHAMPS application upgrades; (accompanied by bill, Senate, No. 978) of Peter J. Durant, John R. Gaskey, Joseph D. McKenna, Donald R. Berthiaume, Jr. and others for legislation to define eligibility requirements for the HomeBase Program; (accompanied by bill, Senate, No. 979) of Peter J. Durant, John R. Gaskey, Joseph D. McKenna, Donald R. Berthiaume, Jr. and others for legislation to mandate the emergency housing assistance program only be available to residents of the commonwealth who have resided in the commonwealth for at least 1 year; (accompanied by bill, Senate, No. 985) of Ryan C. Fattman for legislation to develop an expense reimbursement program relative to 40B condominium units; (accompanied by bill, Senate, No. 986) of Ryan C. Fattman and Alyson M. Sullivan-Almeida for legislation to ensure fair housing for homeless families; (accompanied by bill, Senate, No. 987) of Ryan C. Fattman relative to housing developments in communities with a population less than 30,000 persons; (accompanied by bill, Senate, No. 1000) of Edward J. Kennedy for legislation to create a statutory housing restriction and providing remedies related to statutory housing; (accompanied by bill, Senate, No. 1002) of Edward J. Kennedy for legislation to require a municipal vote relative to tenant occupancy of accessory dwelling units on smaller lots; (accompanied by resolve, Senate, No. 1003) of Edward J. Kennedy that provisions be made for an investigation and study by a special commission (including members of the General Court) to exam the comprehensive permit law for low or moderate income housing under Chapter 40B; (accompanied by bill, Senate, No. 1005) of Vincent Dixon, for legislation for Chapter 40B reform and improvement; (accompanied by bill, Senate, No. 1015) of Michael O. Moore and Ryan C. Fattman for legislation relative to the recovery of emergency assistance funds used on non residents with a financial sponsor; (accompanied by bill, Senate, No. 1024) of Michael F. Rush for legislation to ensure affordable housing in perpetuity; (accompanied by bill, Senate, No. 1026) of Bruce E. Tarr for legislation to create a shelter provider rate study; and (accompanied by bill, Senate, No. 1027) of John C. Velis and Patricia A. Duffy for legislation to require group homes to notify municipalities and abutting property owners prior to commencing operations, report the accompanying Order  (Senate, No. 2765)."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ma-194th-s2765"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Reported from the committee on Housing",
+      "date": "2025-12-04",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:20Z"
+      }
+    },
+    {
+      "description": "Accompanied by S972, S973, S974, S975, S976, S977, S978, S979, S985, S986, S987, S1000, S1002, S1003, S1005, S1015, S1024, S1026 and S1027",
+      "date": "2025-12-04",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:20Z"
+      }
+    },
+    {
+      "description": "Order reported favorably by committee and referred to the committee on Rules of the two branches, acting concurrently",
+      "date": "2025-12-04",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage-favorable",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "the committee on Rules of the two branches, acting concurrently",
+          "entity_type": "organization",
+          "organization_id": null
+        },
+        {
+          "name": "committee on Rules of the two branches, acting concurrently",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:20Z"
+      }
+    },
+    {
+      "description": "Discharged to the committee on Senate Rules",
+      "date": "2025-12-11",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Senate Rules",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:20Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Joint Committee on Housing",
+      "classification": "primary",
+      "entity_type": "organization",
+      "primary": true,
+      "person_id": null,
+      "organization_id": "~{\"name\": \"Joint Committee on Housing\"}"
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://malegislature.gov/Bills/194/S2765.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://malegislature.gov/Bills/194/S2765",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ma/government",
+    "name": "Massachusetts",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ma"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T23:17:20Z",
+    "text_extraction_latest_update": "2026-08-08T00:24:18.402397Z"
+  }
+}

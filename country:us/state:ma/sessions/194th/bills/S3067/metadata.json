@@ -1,0 +1,129 @@
+{
+  "legislative_session": "194th",
+  "identifier": "S3067",
+  "title": "Order relative to authorizing the joint committee on Health Care Financing to make an investigation and study of certain current Senate documents relative to health care financing matters.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "Senate, April 30, 2026 -- The committee on Health Care Financing, to whom was referred the petitions (accompanied by bill, Senate, No. 687) of Cynthia Stone Creem for legislation to ensure access to fair and reasonable pharmacy networks; (accompanied by bill, Senate, No. 734) of James B. Eldridge for legislation to ensure access to medications; (accompanied by bill, Senate, No. 831) of Bruce E. Tarr for legislation to ensure access to prescription medication and community pharmacies; (accompanied by bill, Senate, No. 1232) of Patrick M. O'Connor for legislation to study the delivery of medical care to persons held in custody; (accompanied by bill, Senate, No. 1390) of Julian Cyr for legislation relative to access to psychiatric collaborative care; (accompanied by bill, Senate, No. 1534) of Paul R. Feeney for legislation to protect the independence of clinical decision making; and Senate, March 23, 2026 -- The committee on The Judiciary to whom was referred the petition (accompanied by bill, Senate, No, report the accompanying Order  (Senate, No. 3067)."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ma-194th-s3067"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Reported from the committee on Health Care Financing",
+      "date": "2026-04-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:23Z"
+      }
+    },
+    {
+      "description": "Accompanied by S687, S734, S831, S1232, S1390, S1534 and S2992",
+      "date": "2026-04-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:23Z"
+      }
+    },
+    {
+      "description": "Order reported favorably by committee and referred to the committee on Rules of the two branches, acting concurrently",
+      "date": "2026-04-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage-favorable",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "the committee on Rules of the two branches, acting concurrently",
+          "entity_type": "organization",
+          "organization_id": null
+        },
+        {
+          "name": "committee on Rules of the two branches, acting concurrently",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:23Z"
+      }
+    },
+    {
+      "description": "Discharged to the committee on Senate Rules",
+      "date": "2026-05-14",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "Senate Rules",
+          "entity_type": "organization",
+          "organization_id": null
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-07-21T23:17:23Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Joint Committee on Health Care Financing",
+      "classification": "primary",
+      "entity_type": "organization",
+      "primary": true,
+      "person_id": null,
+      "organization_id": "~{\"name\": \"Joint Committee on Health Care Financing\"}"
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://malegislature.gov/Bills/194/S3067.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://malegislature.gov/Bills/194/S3067",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ma/government",
+    "name": "Massachusetts",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ma"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-07-21T23:17:23Z",
+    "text_extraction_latest_update": "2026-08-08T00:21:21.411584Z"
+  }
+}
