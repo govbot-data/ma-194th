@@ -26,6 +26,24 @@ The documents as the states sent them (PDFs and web pages), and the text read fr
   - All of them: `git fetch --depth 1 origin refs/govbot/files:refs/govbot/files`, then `git show refs/govbot/files:<path>`.
 - **An older repo** (no `.windycivi/layout`) keeps them on `main`, so the clone above already has them.
 
+## Where this data comes from
+
+Massachusetts' 194th session uses govbot's own API-based bill scraper
+([openstates/openstates-scrapers#6138](https://github.com/openstates/openstates-scrapers/pull/6138), not yet merged
+upstream), because OpenStates' page-based scraper can't finish a full run within a day. Since 2026-12-12 the data
+comes from it; before that, from OpenStates' scraper. Sources, dates and commits: [PROVENANCE.md](PROVENANCE.md).
+
+**Known gaps (2026-12-12):**
+
+- **No roll-call votes.** MA's vote scraper hasn't run here yet; no bill has a `vote_event_logs.jsonl`.
+- **Senate and House are as of the 2026-12-07 scrape.** Before that load, Senate bills hadn't been updated since
+  2026-08-07.
+- **No daily runs yet.** The scraper runs by hand until the daily run on the API scraper is set up.
+- **No `substance.jsonl` yet.** Text extraction for MA runs on govbot's home runner, which isn't connected to
+  this repo yet.
+- `first_seen` on the 692 bills and 1,970 action lines added on 2026-12-12 is that day (the load), not the day
+  each was filed.
+
 ---
 
 ## ⚙️ Where This Repo Fits
