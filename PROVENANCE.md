@@ -7,9 +7,9 @@ reader can trace any bill, action or date back to the scrape that produced it.
 
 | | |
 |---|---|
-| Bills (2026-12-12) | 11,980: H 5,734 · S 3,314 · HD 1,373 · SD 1,559 (HD/SD: dockets, filings not yet given a bill number) |
+| Bills (2026-12-30) | 12,122: H 5,759 · S 3,331 · HD 1,418 · SD 1,614 (HD/SD: dockets, filings not yet given a bill number) |
 | Bills with roll-call votes | 0 |
-| Bill scraper | govbot's API-based scraper, [openstates/openstates-scrapers#6138](https://github.com/openstates/openstates-scrapers/pull/6138), not yet merged upstream |
+| Bill scraper | govbot's API-based scraper, [openstates/openstates-scrapers#6138](https://github.com/openstates/openstates-scrapers/pull/6138), not yet merged upstream; since 2026-12-30 from image `ghcr.io/govbot-openstates-scrapers/openstates-scrapers@sha256:8d2feb827…` (`scrapers/ma/bills.py` from [`effc29091`](https://github.com/tamara-builds/openstates-scrapers/commit/effc29091075af4197de895117a4e79479286292)) |
 | Raw scrapes | [`govbot-openstates-scrapers/ma-194th-scraper`](https://github.com/govbot-openstates-scrapers/ma-194th-scraper) |
 
 ## Where the data came from, in order
@@ -48,16 +48,37 @@ reader can trace any bill, action or date back to the scrape that produced it.
      replaced 156 placeholder titles ("Amendment S.2808") with the bills' real titles.
    - **The state auditor lists this as "692 new bills" on 2026-12-12.** It's a catch-up of bills filed since the
      seed, not one day's filings.
+6. **2026-12-30, two runs of the API scraper** on govbot's home runner, bills only, both from image
+   `ghcr.io/govbot-openstates-scrapers/openstates-scrapers@sha256:8d2feb8277cb…` (upstream of 2026-12-04 with
+   `scrapers/ma/bills.py` from
+   [`effc29091`](https://github.com/tamara-builds/openstates-scrapers/commit/effc29091075af4197de895117a4e79479286292),
+   the commit whose spacing rule item 5 applied by hand):
+   - [Run 52691993063](https://github.com/govbot-openstates-scrapers/ma-194th-scraper/actions/runs/52691993063),
+     06:07 to 08:05 UTC: the registry refused the image pull (the repo had no access to the private image yet), so
+     it ran the home runner's copy of the same digest. Formatted into
+     [`c11b6c1c`](https://github.com/govbot-data/ma-194th/commit/c11b6c1c): **142 new bills** (H 25 · S 17 ·
+     HD 45 · SD 55) and **727 action lines** in 289 bills; nothing removed.
+   - [Run 52724370532](https://github.com/govbot-openstates-scrapers/ma-194th-scraper/actions/runs/52724370532),
+     09:47 to 11:34 UTC, after the scrape logs in to the registry: pulled the same digest, 12,084 bills, no new
+     bills or actions ([`9281f139`](https://github.com/govbot-data/ma-194th/commit/9281f139) holds only text
+     extraction's timestamps and files).
+   - **Nothing was scraped between 2026-12-07 and 2026-12-30**, so the first run is a 23-day catch-up, not one
+     day's filings.
 
-## Things to know
+## Things to know (2026-12-30)
 
-- **`first_seen` on everything added on 2026-12-12 is 2026-12-12** (when the load was committed), not the day
-  each bill was filed or the action happened. The action's own date is in `action.occurred_at`.
-- **No roll-call votes.** MA's vote scraper hasn't run here yet.
-- **No daily runs yet.** The scraper runs by hand until the daily run on the API scraper is set up.
-- **No `substance.jsonl` yet.** Text extraction for MA has to run on govbot's home runner (the state's site
-  blocks GitHub's), which isn't connected to this repo yet.
-- **31 docket folders (HD/SD) are no longer in the scrape** (most likely given bill numbers since). They stay
+- **`first_seen` is the day a bill or action reached this repo**, not the day it was filed or happened: 2026-12-12
+  for the 692 bills and 1,970 action lines of the one-time load, 2026-12-30 for the 142 bills and 727 action
+  lines of the first run after a 23-day gap. The action's own date is in `action.occurred_at`.
+- **Senate bills weren't updated from 2026-08-07 until the 2026-12-07 scrape** (loaded 2026-12-12). Both chambers
+  are in every scrape since.
+- **No roll-call votes.** MA's vote scraper hasn't run here yet; no bill has a `vote_event_logs.jsonl`.
+- **The scraper still runs by hand.** The last run was on 2026-12-30, on govbot's home runner with the API scraper:
+  12,084 bills. Formatting and text extraction run daily and pick up whatever the last scrape holds.
+- **Every bill has a `substance.jsonl`** (12,122 on 2026-12-30), built by text extraction on govbot's home runner.
+  The bill's PDF is the source: the bill page's HTML text is only a preview, cut after the first section on long
+  bills. Amendment texts aren't collected yet.
+- **38 docket folders (24 HD, 14 SD) are no longer in the scrape** (most likely given bill numbers since). They stay
   as they were; nothing here deletes them.
 - **Compared with OpenStates:** OpenStates counts about 19,400 bills for Massachusetts' 194th session because it
   keeps some 7,200 of them twice, once under the docket number they were filed with (such as HD 3297) and again
