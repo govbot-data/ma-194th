@@ -28,21 +28,14 @@ The documents as the states sent them (PDFs and web pages), and the text read fr
 
 ## Where this data comes from
 
-Massachusetts' 194th session uses govbot's own API-based bill scraper
-([openstates/openstates-scrapers#6138](https://github.com/openstates/openstates-scrapers/pull/6138), not yet merged
-upstream), because OpenStates' page-based scraper can't finish a full run within a day. Since 2026-12-12 the data
-comes from it; before that, from OpenStates' scraper. Sources, dates and commits: [PROVENANCE.md](PROVENANCE.md).
+**This session runs govbot's fix of the OpenStates scraper**, not OpenStates' own image, until OpenStates releases the fix.
 
-**Known gaps (2026-12-12):**
+- **The fix:** Reads each bill's details and history from malegislature.gov's JSON API instead of its bill pages, so a full session scrape finishes within a day.
+- **Its code:** [`tamara-builds/openstates-scrapers` commit `effc29091`](https://github.com/tamara-builds/openstates-scrapers/commit/effc29091075af4197de895117a4e79479286292) on branch [`ma-api-scraper`](https://github.com/tamara-builds/openstates-scrapers/tree/ma-api-scraper), built on OpenStates' [`ca6b4f69b`](https://github.com/openstates/openstates-scrapers/commit/ca6b4f69b2f50e09b0b68bc394cfdcded9859fc2).
+- **The image:** `ghcr.io/govbot-openstates-scrapers/openstates-scrapers@sha256:8d2feb8277cb9f9f201c0702bcb9fa833a473f3796044e97363d5af7bb923ce2`
+- **At OpenStates:** issue [openstates/issues#1469](https://github.com/openstates/issues/issues/1469), pull request [openstates/openstates-scrapers#6138](https://github.com/openstates/openstates-scrapers/pull/6138). This session goes back to OpenStates' own image once the fix is merged and released.
 
-- **No roll-call votes.** MA's vote scraper hasn't run here yet; no bill has a `vote_event_logs.jsonl`.
-- **Senate and House are as of the 2026-12-07 scrape.** Before that load, Senate bills hadn't been updated since
-  2026-08-07.
-- **No daily runs yet.** The scraper runs by hand until the daily run on the API scraper is set up.
-- **No `substance.jsonl` yet.** Text extraction for MA runs on govbot's home runner, which isn't connected to
-  this repo yet.
-- `first_seen` on the 692 bills and 1,970 action lines added on 2026-12-12 is that day (the load), not the day
-  each was filed.
+Sources, dates and known gaps: [PROVENANCE.md](PROVENANCE.md).
 
 ---
 
