@@ -1,0 +1,213 @@
+{
+  "legislative_session": "194th",
+  "identifier": "S3329",
+  "title": "An Act to build resilience for Massachusetts communities",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "Senate, December 28, 2026 -- Report of the committee of conference on the disagreeing votes of the two branches with reference to the House amendment to the Senate Bill to build resilience for Massachusetts communities (Senate, No. 3064) (amended by the House striking out all after the enacting clause and inserting in place thereof the text of House document numbered 5518),-- reports, a \u201cBill to build resilience for Massachusetts communities.\u201d (Senate, No. 3329)."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ma-194th-s3329"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Reported from the committee of conference",
+      "date": "2026-12-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:34Z"
+      }
+    },
+    {
+      "description": "Reported on S3064",
+      "date": "2026-12-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:34Z"
+      }
+    },
+    {
+      "description": "Committee of conference report accepted",
+      "date": "2026-12-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:34Z"
+      }
+    },
+    {
+      "description": "Referred to the committee on House Steering, Policy and Scheduling",
+      "date": "2026-12-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "committee on House Steering, Policy and Scheduling",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"committee on House Steering, Policy and Scheduling\"}"
+        },
+        {
+          "name": "the committee on House Steering, Policy and Scheduling",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on House Steering, Policy and Scheduling\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:34Z"
+      }
+    },
+    {
+      "description": "Committee reported that the matter be placed in the Orders of the Day for the next sitting, the question being on acceptance",
+      "date": "2026-12-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:34Z"
+      }
+    },
+    {
+      "description": "Rules suspended",
+      "date": "2026-12-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:34Z"
+      }
+    },
+    {
+      "description": "Committee of conference report accepted, in concurrence - 143 YEAS to 2 NAYS (See YEA and NAY No. 283 )",
+      "date": "2026-12-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "concurrence"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:34Z"
+      }
+    },
+    {
+      "description": "Emergency preamble adopted",
+      "date": "2026-12-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:34Z"
+      }
+    },
+    {
+      "description": "Emergency preamble adopted",
+      "date": "2026-12-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:34Z"
+      }
+    },
+    {
+      "description": "Enacted - 141 YEAS to 0 NAYS (See YEA and NAY No. 288 )",
+      "date": "2026-12-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:34Z"
+      }
+    },
+    {
+      "description": "Enacted -see   Roll Call #250 (Yeas 38 to Nays 2)",
+      "date": "2026-12-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:34Z"
+      }
+    },
+    {
+      "description": "Laid before the Governor",
+      "date": "2026-12-29",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:34Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Environmental Bond",
+      "classification": "primary",
+      "entity_type": "organization",
+      "primary": true,
+      "person_id": null,
+      "organization_id": "~{\"name\": \"Environmental Bond\"}"
+    },
+    {
+      "name": "Maura T. Healey",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Maura T. Healey\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://malegislature.gov/Bills/194/S3329.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://malegislature.gov/Bills/194/S3329",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ma/government",
+    "name": "Massachusetts",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ma"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-30T08:06:34Z"
+  }
+}

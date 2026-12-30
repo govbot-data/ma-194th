@@ -228,6 +228,16 @@
       "_processing": {
         "log_file_created": "2026-12-12T07:42:58Z"
       }
+    },
+    {
+      "description": "Reported, in part, see H5759",
+      "date": "2026-12-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:29Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -261,7 +271,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-12T07:42:58Z",
+    "logs_latest_update": "2026-12-30T08:06:29Z",
     "text_extraction_latest_update": "2026-12-13T05:09:57.294814Z",
     "text_extraction_from_logs_update": "2026-12-12T07:42:58Z"
   }

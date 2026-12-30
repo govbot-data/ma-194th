@@ -163,6 +163,75 @@
       "_processing": {
         "log_file_created": "2026-12-06T18:42:26Z"
       }
+    },
+    {
+      "description": "Taken out of the Orders of the Day",
+      "date": "2026-12-21",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:31Z"
+      }
+    },
+    {
+      "description": "Read third",
+      "date": "2026-12-21",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:31Z"
+      }
+    },
+    {
+      "description": "Amended (Velis) by striking out all after the enacting clause and inserting in place thereof the text of S3323",
+      "date": "2026-12-21",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:31Z"
+      }
+    },
+    {
+      "description": "Passed to be engrossed",
+      "date": "2026-12-21",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:31Z"
+      }
+    },
+    {
+      "description": "Referred to the committee on Bills in the Third Reading",
+      "date": "2026-12-21",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "committee on Bills in the Third Reading",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"committee on Bills in the Third Reading\"}"
+        },
+        {
+          "name": "the committee on Bills in the Third Reading",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on Bills in the Third Reading\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:31Z"
+      }
     }
   ],
   "sponsorships": [
@@ -211,7 +280,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-06T18:42:26Z",
+    "logs_latest_update": "2026-12-30T08:06:31Z",
     "text_extraction_latest_update": "2026-12-13T01:25:38.345455Z",
     "text_extraction_from_logs_update": "2026-12-06T18:42:26Z"
   }

@@ -118,6 +118,30 @@
       "_processing": {
         "log_file_created": "2026-07-21T23:17:15Z"
       }
+    },
+    {
+      "description": "Read third",
+      "date": "2026-12-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:29Z"
+      }
+    },
+    {
+      "description": "Amended by substitution of bill with the same title, see H5740",
+      "date": "2026-12-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:29Z"
+      }
     }
   ],
   "sponsorships": [
@@ -166,7 +190,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T23:17:32Z",
+    "logs_latest_update": "2026-12-30T08:06:29Z",
     "text_extraction_latest_update": "2026-12-13T06:21:44.686700Z",
     "text_extraction_from_logs_update": "2026-07-21T23:17:32Z"
   }

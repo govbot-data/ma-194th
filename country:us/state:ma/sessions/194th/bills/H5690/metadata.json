@@ -90,6 +90,29 @@
       "_processing": {
         "log_file_created": "2026-12-12T07:42:56Z"
       }
+    },
+    {
+      "description": "Read third and passed to be engrossed",
+      "date": "2026-12-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:33Z"
+      }
+    },
+    {
+      "description": "Read; and placed in the Orders of the Day for the next session",
+      "date": "2026-12-21",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:33Z"
+      }
     }
   ],
   "sponsorships": [
@@ -140,7 +163,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-12T07:42:56Z",
+    "logs_latest_update": "2026-12-30T08:06:33Z",
     "text_extraction_latest_update": "2026-12-13T05:22:20.063557Z",
     "text_extraction_from_logs_update": "2026-12-12T07:42:56Z"
   }

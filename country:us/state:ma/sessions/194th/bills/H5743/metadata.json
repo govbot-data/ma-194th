@@ -1,0 +1,133 @@
+{
+  "legislative_session": "194th",
+  "identifier": "H5743",
+  "title": "An Act authorizing the town of Lancaster to place a question on the town election ballot authorizing the town to grant licenses for the sale of all alcoholic beverages not to be drunk on the premises",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "By Representative Kilcoyne of Clinton and Senator Cronin, a joint petition (accompanied by bill, House, No. 5743) of Meghan K. Kilcoyne and John J. Cronin (by vote of the town) that the town of Lancaster be authorized to place a question on the town election ballot authorizing the town to grant licenses for the sale of all alcoholic beverages not to be drunk on the premises.  Consumer Protection and Professional Licensure.  [Local Approval Received.]"
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-ma-194th-h5743"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Referred to the committee on Consumer Protection and Professional Licensure",
+      "date": "2026-12-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "committee on Consumer Protection and Professional Licensure",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"committee on Consumer Protection and Professional Licensure\"}"
+        },
+        {
+          "name": "the committee on Consumer Protection and Professional Licensure",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on Consumer Protection and Professional Licensure\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:31Z"
+      }
+    },
+    {
+      "description": "Senate concurred",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:31Z"
+      }
+    },
+    {
+      "description": "Hearing scheduled for 12/21/2026 from 09:00 AM-05:00 PM in Written Testimony Only",
+      "date": "2026-12-16",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:31Z"
+      }
+    },
+    {
+      "description": "Accompanied a new draft, see H5756",
+      "date": "2026-12-24",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:31Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Meghan K. Kilcoyne",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"Meghan K. Kilcoyne\"}",
+      "organization_id": null
+    },
+    {
+      "name": "John J. Cronin",
+      "classification": "cosponsor",
+      "entity_type": "person",
+      "primary": false,
+      "person_id": "~{\"name\": \"John J. Cronin\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [
+    {
+      "identifier": "HD 6629",
+      "legislative_session": "194th",
+      "relation_type": "replaces"
+    }
+  ],
+  "versions": [
+    {
+      "note": "Bill Text",
+      "links": [
+        {
+          "url": "https://malegislature.gov/Bills/194/H5743.pdf",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://malegislature.gov/Bills/194/H5743",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ma/government",
+    "name": "Massachusetts",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ma"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-12-30T08:06:31Z"
+  }
+}

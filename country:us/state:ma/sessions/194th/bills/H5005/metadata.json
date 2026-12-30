@@ -82,6 +82,16 @@
       "_processing": {
         "log_file_created": "2026-07-21T23:17:18Z"
       }
+    },
+    {
+      "description": "Approved by people at state election, Chapter 285 of the Acts of 2026",
+      "date": "2026-11-03",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:34Z"
+      }
     }
   ],
   "sponsorships": [],
@@ -121,7 +131,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T23:17:18Z",
+    "logs_latest_update": "2026-12-30T08:06:34Z",
     "text_extraction_latest_update": "2026-12-12T21:58:05.351042Z",
     "text_extraction_from_logs_update": "2026-07-21T23:17:18Z"
   }

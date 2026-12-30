@@ -161,6 +161,18 @@
       "_processing": {
         "log_file_created": "2026-12-12T07:43:02Z"
       }
+    },
+    {
+      "description": "Signed by the Governor, Chapter 287 of the Acts of 2026",
+      "date": "2026-12-03",
+      "organization_id": "~{\"classification\": \"executive\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:33Z"
+      }
     }
   ],
   "sponsorships": [
@@ -219,7 +231,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-12T07:43:02Z",
+    "logs_latest_update": "2026-12-30T08:06:33Z",
     "text_extraction_latest_update": "2026-12-13T05:04:12.136536Z",
     "text_extraction_from_logs_update": "2026-12-12T07:43:02Z"
   }

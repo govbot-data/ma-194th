@@ -108,6 +108,42 @@
       "_processing": {
         "log_file_created": "2026-12-05T20:07:07Z"
       }
+    },
+    {
+      "description": "Read third and passed to be engrossed",
+      "date": "2026-12-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:31Z"
+      }
+    },
+    {
+      "description": "Read; and referred to the committee on Senate Rules",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "committee on Senate Rules",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"committee on Senate Rules\"}"
+        },
+        {
+          "name": "the committee on Senate Rules",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on Senate Rules\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:31Z"
+      }
     }
   ],
   "sponsorships": [
@@ -156,7 +192,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-05T20:07:07Z",
+    "logs_latest_update": "2026-12-30T08:06:31Z",
     "text_extraction_latest_update": "2026-12-13T03:59:30.759350Z",
     "text_extraction_from_logs_update": "2026-12-05T20:07:07Z"
   }

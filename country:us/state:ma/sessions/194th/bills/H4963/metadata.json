@@ -62,6 +62,30 @@
       "_processing": {
         "log_file_created": "2026-12-12T07:43:00Z"
       }
+    },
+    {
+      "description": "Bill reported favorably by committee as changed and referred to the committee on House Steering, Policy and Scheduling",
+      "date": "2026-12-17",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage-favorable",
+        "referral-committee"
+      ],
+      "related_entities": [
+        {
+          "name": "committee on House Steering, Policy and Scheduling",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"committee on House Steering, Policy and Scheduling\"}"
+        },
+        {
+          "name": "the committee on House Steering, Policy and Scheduling",
+          "entity_type": "organization",
+          "organization_id": "~{\"name\": \"the committee on House Steering, Policy and Scheduling\"}"
+        }
+      ],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:27Z"
+      }
     }
   ],
   "sponsorships": [
@@ -118,7 +142,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-12T07:43:00Z",
+    "logs_latest_update": "2026-12-30T08:06:27Z",
     "text_extraction_latest_update": "2026-12-13T05:13:23.569613Z",
     "text_extraction_from_logs_update": "2026-12-12T07:43:00Z"
   }

@@ -184,6 +184,19 @@
       "_processing": {
         "log_file_created": "2026-12-12T07:43:01Z"
       }
+    },
+    {
+      "description": "Read third and passed to be engrossed",
+      "date": "2026-12-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:32Z"
+      }
     }
   ],
   "sponsorships": [
@@ -240,7 +253,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-12T07:43:01Z",
+    "logs_latest_update": "2026-12-30T08:06:32Z",
     "text_extraction_latest_update": "2026-12-13T03:54:34.426456Z",
     "text_extraction_from_logs_update": "2026-12-12T07:43:01Z"
   }

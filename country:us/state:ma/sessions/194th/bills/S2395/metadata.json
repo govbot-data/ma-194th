@@ -96,6 +96,48 @@
       "_processing": {
         "log_file_created": "2026-07-21T23:17:25Z"
       }
+    },
+    {
+      "description": "Committee reported that the matter be placed in the Orders of the Day for the next session with an amendment, substituting a new draft, see S3324",
+      "date": "2026-12-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:31Z"
+      }
+    },
+    {
+      "description": "Rules suspended",
+      "date": "2026-12-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:31Z"
+      }
+    },
+    {
+      "description": "Read second",
+      "date": "2026-12-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:31Z"
+      }
+    },
+    {
+      "description": "New draft substituted, see S3324",
+      "date": "2026-12-23",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:31Z"
+      }
     }
   ],
   "sponsorships": [
@@ -152,7 +194,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-21T23:17:25Z",
+    "logs_latest_update": "2026-12-30T08:06:31Z",
     "text_extraction_latest_update": "2026-12-13T04:25:41.215978Z",
     "text_extraction_from_logs_update": "2026-07-21T23:17:25Z"
   }

@@ -307,6 +307,72 @@
       "_processing": {
         "log_file_created": "2026-12-12T07:42:57Z"
       }
+    },
+    {
+      "description": "Bills in the Third Reading special report accepted",
+      "date": "2026-12-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:28Z"
+      }
+    },
+    {
+      "description": "Governor's amendment considered (in the form approved by the committee on Bills in the Third Reading)",
+      "date": "2026-12-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:28Z"
+      }
+    },
+    {
+      "description": "Governor's amendment adopted",
+      "date": "2026-12-09",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:28Z"
+      }
+    },
+    {
+      "description": "Re-enacted - 135 YEAS to 0 NAYS (See YEA and NAY No. 276 )",
+      "date": "2026-12-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:28Z"
+      }
+    },
+    {
+      "description": "Re-enacted  -see   Roll Call #244 (Yeas 39 to Nays 0)",
+      "date": "2026-12-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:28Z"
+      }
+    },
+    {
+      "description": "Laid before the Governor",
+      "date": "2026-12-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:28Z"
+      }
     }
   ],
   "sponsorships": [
@@ -349,7 +415,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-12T07:42:57Z",
+    "logs_latest_update": "2026-12-30T08:06:28Z",
     "text_extraction_latest_update": "2026-12-13T04:28:06.574037Z",
     "text_extraction_from_logs_update": "2026-12-12T07:42:57Z"
   }

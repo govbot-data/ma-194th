@@ -96,6 +96,43 @@
       "_processing": {
         "log_file_created": "2026-12-12T07:43:02Z"
       }
+    },
+    {
+      "description": "Read third and passed to be engrossed",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:35Z"
+      }
+    },
+    {
+      "description": "Enacted",
+      "date": "2026-12-16",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:35Z"
+      }
+    },
+    {
+      "description": "Enacted and laid before the Governor",
+      "date": "2026-12-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:35Z"
+      }
     }
   ],
   "sponsorships": [
@@ -138,7 +175,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-12T07:43:02Z",
+    "logs_latest_update": "2026-12-30T08:06:35Z",
     "text_extraction_latest_update": "2026-12-13T04:29:45.312590Z",
     "text_extraction_from_logs_update": "2026-12-12T07:43:02Z"
   }

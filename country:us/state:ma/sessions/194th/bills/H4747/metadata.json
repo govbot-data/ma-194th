@@ -191,6 +191,32 @@
       "_processing": {
         "log_file_created": "2026-12-06T18:42:26Z"
       }
+    },
+    {
+      "description": "Read third and passed to be engrossed",
+      "date": "2026-12-07",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage",
+        "reading-3"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:28Z"
+      }
+    },
+    {
+      "description": "Read, rules suspended, read second and ordered to a third reading",
+      "date": "2026-12-10",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:28Z"
+      }
     }
   ],
   "sponsorships": [
@@ -239,7 +265,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-06T18:42:26Z",
+    "logs_latest_update": "2026-12-30T08:06:28Z",
     "text_extraction_latest_update": "2026-12-13T03:27:04.749603Z",
     "text_extraction_from_logs_update": "2026-12-06T18:42:26Z"
   }

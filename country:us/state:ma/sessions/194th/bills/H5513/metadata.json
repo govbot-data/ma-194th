@@ -200,6 +200,40 @@
       "_processing": {
         "log_file_created": "2026-12-12T07:42:57Z"
       }
+    },
+    {
+      "description": "House concurred in the Senate amendment",
+      "date": "2026-12-14",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:34Z"
+      }
+    },
+    {
+      "description": "Enacted",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:34Z"
+      }
+    },
+    {
+      "description": "Enacted and laid before the Governor",
+      "date": "2026-12-15",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:34Z"
+      }
     }
   ],
   "sponsorships": [
@@ -264,7 +298,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-12T07:42:57Z",
+    "logs_latest_update": "2026-12-30T08:06:34Z",
     "text_extraction_latest_update": "2026-12-13T04:28:43.640439Z",
     "text_extraction_from_logs_update": "2026-12-12T07:42:57Z"
   }

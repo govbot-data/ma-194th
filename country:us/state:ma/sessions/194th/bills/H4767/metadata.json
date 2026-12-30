@@ -290,6 +290,28 @@
       "_processing": {
         "log_file_created": "2026-07-26T13:48:25Z"
       }
+    },
+    {
+      "description": "Reported by H5739",
+      "date": "2026-12-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "concurrence"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:31Z"
+      }
+    },
+    {
+      "description": "Accompanied H5739",
+      "date": "2026-12-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:31Z"
+      }
     }
   ],
   "sponsorships": [
@@ -884,7 +906,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-07-26T13:48:25Z",
+    "logs_latest_update": "2026-12-30T08:06:31Z",
     "text_extraction_latest_update": "2026-12-12T22:15:16.854970Z",
     "text_extraction_from_logs_update": "2026-07-26T13:48:25Z"
   }

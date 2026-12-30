@@ -95,6 +95,31 @@
       "_processing": {
         "log_file_created": "2026-12-12T07:43:04Z"
       }
+    },
+    {
+      "description": "Bill reported favorably by committee",
+      "date": "2026-12-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:29Z"
+      }
+    },
+    {
+      "description": "Read, rules suspended, read second and ordered to a third reading",
+      "date": "2026-12-17",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-1",
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-30T08:06:29Z"
+      }
     }
   ],
   "sponsorships": [
@@ -151,7 +176,7 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-12T07:43:04Z",
+    "logs_latest_update": "2026-12-30T08:06:29Z",
     "text_extraction_latest_update": "2026-12-13T00:52:27.222909Z",
     "text_extraction_from_logs_update": "2026-12-12T07:43:04Z"
   }
