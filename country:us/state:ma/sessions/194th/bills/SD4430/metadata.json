@@ -71,6 +71,11 @@
     "division_id": "ocd-division/country:us/state:ma"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-30T08:06:27Z"
+    "logs_latest_update": "2026-12-30T08:06:27Z",
+    "text_extraction_unavailable": {
+      "reason": "no_text_layer",
+      "checked_at": "2026-12-30T08:09:29.151248Z",
+      "from_logs_update": "2026-12-30T08:06:27Z"
+    }
   }
 }
