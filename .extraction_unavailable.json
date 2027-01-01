@@ -1,32 +1,932 @@
 [
   {
-    "bill_id": "HD6672",
+    "bill_id": "H18",
     "reason": "no_text_layer",
-    "metadata_file": "/home/govbot-runner/actions-runner-5/_work/ma-194th/ma-194th/country:us/state:ma/sessions/194th/bills/HD6672/metadata.json"
+    "checked_at": "2026-12-30T03:51:18.775902Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/H18/metadata.json"
   },
   {
-    "bill_id": "SD4430",
+    "bill_id": "H5608",
     "reason": "no_text_layer",
-    "metadata_file": "/home/govbot-runner/actions-runner-5/_work/ma-194th/ma-194th/country:us/state:ma/sessions/194th/bills/SD4430/metadata.json"
+    "checked_at": "2026-12-30T03:51:08.082749Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/H5608/metadata.json"
   },
   {
     "bill_id": "H5684",
     "reason": "download_failed",
-    "metadata_file": "/home/govbot-runner/actions-runner-5/_work/ma-194th/ma-194th/country:us/state:ma/sessions/194th/bills/H5684/metadata.json"
+    "checked_at": "2026-12-30T08:12:46.359151Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/H5684/metadata.json"
   },
   {
-    "bill_id": "SD4448",
+    "bill_id": "HD167",
     "reason": "download_failed",
-    "metadata_file": "/home/govbot-runner/actions-runner-5/_work/ma-194th/ma-194th/country:us/state:ma/sessions/194th/bills/SD4448/metadata.json"
+    "checked_at": "2026-12-30T03:57:11.208264Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD167/metadata.json"
   },
   {
-    "bill_id": "SD4416",
+    "bill_id": "HD168",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:51:47.708071Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD168/metadata.json"
+  },
+  {
+    "bill_id": "HD169",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:55:23.593929Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD169/metadata.json"
+  },
+  {
+    "bill_id": "HD171",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:52:54.222256Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD171/metadata.json"
+  },
+  {
+    "bill_id": "HD172",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:54:53.772757Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD172/metadata.json"
+  },
+  {
+    "bill_id": "HD173",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:56:52.559721Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD173/metadata.json"
+  },
+  {
+    "bill_id": "HD174",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:52:56.577495Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD174/metadata.json"
+  },
+  {
+    "bill_id": "HD175",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:51:10.453594Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD175/metadata.json"
+  },
+  {
+    "bill_id": "HD176",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:53:37.764211Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD176/metadata.json"
+  },
+  {
+    "bill_id": "HD177",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:55:58.859202Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD177/metadata.json"
+  },
+  {
+    "bill_id": "HD178",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:56:12.696070Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD178/metadata.json"
+  },
+  {
+    "bill_id": "HD179",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:53:15.724398Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD179/metadata.json"
+  },
+  {
+    "bill_id": "HD2303",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:54:26.362959Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD2303/metadata.json"
+  },
+  {
+    "bill_id": "HD2304",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:52:51.103698Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD2304/metadata.json"
+  },
+  {
+    "bill_id": "HD2305",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:50:51.627388Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD2305/metadata.json"
+  },
+  {
+    "bill_id": "HD4268",
     "reason": "no_text_layer",
-    "metadata_file": "/home/govbot-runner/actions-runner-5/_work/ma-194th/ma-194th/country:us/state:ma/sessions/194th/bills/SD4416/metadata.json"
+    "checked_at": "2026-12-30T03:56:28.154242Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD4268/metadata.json"
+  },
+  {
+    "bill_id": "HD4272",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:57:39.254343Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD4272/metadata.json"
+  },
+  {
+    "bill_id": "HD4273",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:50:40.194997Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD4273/metadata.json"
+  },
+  {
+    "bill_id": "HD4282",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:56:25.890219Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD4282/metadata.json"
+  },
+  {
+    "bill_id": "HD4283",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:53:51.806254Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD4283/metadata.json"
+  },
+  {
+    "bill_id": "HD4290",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:54:29.015313Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD4290/metadata.json"
+  },
+  {
+    "bill_id": "HD4366",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:53:18.749953Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD4366/metadata.json"
+  },
+  {
+    "bill_id": "HD4367",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:53:06.348584Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD4367/metadata.json"
+  },
+  {
+    "bill_id": "HD4368",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:54:44.673571Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD4368/metadata.json"
+  },
+  {
+    "bill_id": "HD4369",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:55:36.602618Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD4369/metadata.json"
+  },
+  {
+    "bill_id": "HD4377",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:55:12.721691Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD4377/metadata.json"
+  },
+  {
+    "bill_id": "HD4456",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:51:13.114619Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD4456/metadata.json"
+  },
+  {
+    "bill_id": "HD4457",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:50:43.633737Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD4457/metadata.json"
+  },
+  {
+    "bill_id": "HD4478",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:51:28.805051Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD4478/metadata.json"
+  },
+  {
+    "bill_id": "HD4479",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:53:27.135158Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD4479/metadata.json"
+  },
+  {
+    "bill_id": "HD4496",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:54:58.572273Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD4496/metadata.json"
+  },
+  {
+    "bill_id": "HD4624",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:52:07.845296Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD4624/metadata.json"
+  },
+  {
+    "bill_id": "HD4630",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:55:43.839387Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD4630/metadata.json"
+  },
+  {
+    "bill_id": "HD4650",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:54:50.216680Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD4650/metadata.json"
+  },
+  {
+    "bill_id": "HD4664",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:52:38.149952Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD4664/metadata.json"
+  },
+  {
+    "bill_id": "HD4674",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:56:33.712881Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD4674/metadata.json"
+  },
+  {
+    "bill_id": "HD4753",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:57:19.386450Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD4753/metadata.json"
+  },
+  {
+    "bill_id": "HD4813",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:51:15.991760Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD4813/metadata.json"
+  },
+  {
+    "bill_id": "HD4912",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:57:45.925042Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD4912/metadata.json"
+  },
+  {
+    "bill_id": "HD4960",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:55:15.084725Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD4960/metadata.json"
+  },
+  {
+    "bill_id": "HD5005",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:53:35.026291Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5005/metadata.json"
+  },
+  {
+    "bill_id": "HD5025",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:51:44.999627Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5025/metadata.json"
+  },
+  {
+    "bill_id": "HD5026",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:52:45.092215Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5026/metadata.json"
+  },
+  {
+    "bill_id": "HD5055",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:56:30.891750Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5055/metadata.json"
+  },
+  {
+    "bill_id": "HD5121",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:53:48.763550Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5121/metadata.json"
+  },
+  {
+    "bill_id": "HD5122",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:54:21.068114Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5122/metadata.json"
+  },
+  {
+    "bill_id": "HD5123",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:52:48.108914Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5123/metadata.json"
+  },
+  {
+    "bill_id": "HD5129",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:50:46.935904Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5129/metadata.json"
+  },
+  {
+    "bill_id": "HD5130",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:56:23.441604Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5130/metadata.json"
+  },
+  {
+    "bill_id": "HD5131",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:56:45.090438Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5131/metadata.json"
+  },
+  {
+    "bill_id": "HD5141",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:56:50.311165Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5141/metadata.json"
+  },
+  {
+    "bill_id": "HD5142",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:54:55.730311Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5142/metadata.json"
+  },
+  {
+    "bill_id": "HD5179",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:56:20.773402Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5179/metadata.json"
+  },
+  {
+    "bill_id": "HD5234",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:54:32.327740Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5234/metadata.json"
+  },
+  {
+    "bill_id": "HD5235",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:57:06.336112Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5235/metadata.json"
+  },
+  {
+    "bill_id": "HD5236",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:51:39.411578Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5236/metadata.json"
+  },
+  {
+    "bill_id": "HD5239",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:51:02.094234Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5239/metadata.json"
+  },
+  {
+    "bill_id": "HD5240",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:54:19.139789Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5240/metadata.json"
+  },
+  {
+    "bill_id": "HD5259",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:54:10.896285Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5259/metadata.json"
+  },
+  {
+    "bill_id": "HD5336",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:51:50.705405Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5336/metadata.json"
+  },
+  {
+    "bill_id": "HD5338",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:53:42.224366Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5338/metadata.json"
+  },
+  {
+    "bill_id": "HD5375",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:56:14.873208Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5375/metadata.json"
+  },
+  {
+    "bill_id": "HD5376",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:54:34.356334Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5376/metadata.json"
+  },
+  {
+    "bill_id": "HD5419",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:50:58.860267Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5419/metadata.json"
+  },
+  {
+    "bill_id": "HD5465",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:56:38.988724Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5465/metadata.json"
+  },
+  {
+    "bill_id": "HD5502",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:55:26.345947Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5502/metadata.json"
+  },
+  {
+    "bill_id": "HD5547",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:51:42.017885Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5547/metadata.json"
+  },
+  {
+    "bill_id": "HD5548",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:51:57.002449Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5548/metadata.json"
+  },
+  {
+    "bill_id": "HD5549",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:52:35.442899Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5549/metadata.json"
+  },
+  {
+    "bill_id": "HD5550",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:54:36.485792Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5550/metadata.json"
+  },
+  {
+    "bill_id": "HD5551",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:57:08.618734Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5551/metadata.json"
+  },
+  {
+    "bill_id": "HD5552",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:52:40.220930Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5552/metadata.json"
+  },
+  {
+    "bill_id": "HD5553",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:51:05.045234Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5553/metadata.json"
+  },
+  {
+    "bill_id": "HD5585",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:57:13.823973Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5585/metadata.json"
+  },
+  {
+    "bill_id": "HD5586",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:53:09.283542Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5586/metadata.json"
+  },
+  {
+    "bill_id": "HD5587",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:55:56.490681Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5587/metadata.json"
+  },
+  {
+    "bill_id": "HD5588",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:51:26.512817Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5588/metadata.json"
+  },
+  {
+    "bill_id": "HD5624",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:50:53.740070Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5624/metadata.json"
+  },
+  {
+    "bill_id": "HD5627",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:54:42.035025Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5627/metadata.json"
+  },
+  {
+    "bill_id": "HD5628",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:57:22.443898Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5628/metadata.json"
+  },
+  {
+    "bill_id": "HD5653",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:53:53.966432Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5653/metadata.json"
+  },
+  {
+    "bill_id": "HD5660",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:51:31.865461Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5660/metadata.json"
+  },
+  {
+    "bill_id": "HD5673",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:52:58.712412Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5673/metadata.json"
+  },
+  {
+    "bill_id": "HD5676",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:53:32.240418Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5676/metadata.json"
+  },
+  {
+    "bill_id": "HD5677",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:56:10.188898Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5677/metadata.json"
+  },
+  {
+    "bill_id": "HD5678",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:57:35.781271Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5678/metadata.json"
+  },
+  {
+    "bill_id": "HD5679",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:56:01.464002Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5679/metadata.json"
+  },
+  {
+    "bill_id": "HD5693",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:54:06.500358Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5693/metadata.json"
+  },
+  {
+    "bill_id": "HD5708",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:56:07.117461Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5708/metadata.json"
+  },
+  {
+    "bill_id": "HD5709",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:57:48.965857Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5709/metadata.json"
+  },
+  {
+    "bill_id": "HD5725",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:53:29.273932Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5725/metadata.json"
+  },
+  {
+    "bill_id": "HD5845",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:53:45.160070Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5845/metadata.json"
+  },
+  {
+    "bill_id": "HD5851",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:54:39.475262Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5851/metadata.json"
+  },
+  {
+    "bill_id": "HD5853",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:51:53.830292Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5853/metadata.json"
+  },
+  {
+    "bill_id": "HD5877",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:54:23.935144Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5877/metadata.json"
+  },
+  {
+    "bill_id": "HD5884",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:55:39.118736Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5884/metadata.json"
+  },
+  {
+    "bill_id": "HD5885",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:51:21.329103Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5885/metadata.json"
+  },
+  {
+    "bill_id": "HD5907",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:56:36.192566Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5907/metadata.json"
+  },
+  {
+    "bill_id": "HD5960",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:56:55.148883Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5960/metadata.json"
+  },
+  {
+    "bill_id": "HD5965",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:52:01.846873Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5965/metadata.json"
+  },
+  {
+    "bill_id": "HD5969",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:55:08.898701Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5969/metadata.json"
+  },
+  {
+    "bill_id": "HD5982",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:55:41.589694Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD5982/metadata.json"
+  },
+  {
+    "bill_id": "HD6027",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:53:56.313567Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD6027/metadata.json"
+  },
+  {
+    "bill_id": "HD6030",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:57:03.437765Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD6030/metadata.json"
+  },
+  {
+    "bill_id": "HD6067",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:57:24.689662Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD6067/metadata.json"
+  },
+  {
+    "bill_id": "HD6069",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:55:53.408684Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD6069/metadata.json"
+  },
+  {
+    "bill_id": "HD6081",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:55:20.243695Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD6081/metadata.json"
+  },
+  {
+    "bill_id": "HD6085",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:53:03.498015Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD6085/metadata.json"
+  },
+  {
+    "bill_id": "HD6153",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:55:17.872818Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD6153/metadata.json"
+  },
+  {
+    "bill_id": "HD6269",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:53:59.091529Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD6269/metadata.json"
+  },
+  {
+    "bill_id": "HD6352",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:54:09.005578Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD6352/metadata.json"
+  },
+  {
+    "bill_id": "HD6363",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:54:03.765359Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD6363/metadata.json"
+  },
+  {
+    "bill_id": "HD6401",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:56:03.962353Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD6401/metadata.json"
+  },
+  {
+    "bill_id": "HD6614",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:50:56.250255Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD6614/metadata.json"
+  },
+  {
+    "bill_id": "HD6615",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:52:42.762322Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD6615/metadata.json"
   },
   {
     "bill_id": "HD6658",
     "reason": "no_text_layer",
-    "metadata_file": "/home/govbot-runner/actions-runner-5/_work/ma-194th/ma-194th/country:us/state:ma/sessions/194th/bills/HD6658/metadata.json"
+    "checked_at": "2026-12-30T08:39:55.732923Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD6658/metadata.json"
+  },
+  {
+    "bill_id": "HD6672",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T08:08:13.811543Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD6672/metadata.json"
+  },
+  {
+    "bill_id": "HD98",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:51:59.307567Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/HD98/metadata.json"
+  },
+  {
+    "bill_id": "SD100",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:55:32.743079Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD100/metadata.json"
+  },
+  {
+    "bill_id": "SD1161",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:55:46.273663Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD1161/metadata.json"
+  },
+  {
+    "bill_id": "SD120",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:53:23.848654Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD120/metadata.json"
+  },
+  {
+    "bill_id": "SD2320",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:57:32.381403Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD2320/metadata.json"
+  },
+  {
+    "bill_id": "SD2405",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:57:26.972238Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD2405/metadata.json"
+  },
+  {
+    "bill_id": "SD2406",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:52:32.923719Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD2406/metadata.json"
+  },
+  {
+    "bill_id": "SD261",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:53:21.626405Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD261/metadata.json"
+  },
+  {
+    "bill_id": "SD2636",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:52:10.883355Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD2636/metadata.json"
+  },
+  {
+    "bill_id": "SD2667",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:57:29.638891Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD2667/metadata.json"
+  },
+  {
+    "bill_id": "SD2680",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:53:12.008905Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD2680/metadata.json"
+  },
+  {
+    "bill_id": "SD2820",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:53:00.750983Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD2820/metadata.json"
+  },
+  {
+    "bill_id": "SD2836",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:55:06.168455Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD2836/metadata.json"
+  },
+  {
+    "bill_id": "SD2914",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:51:37.170479Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD2914/metadata.json"
+  },
+  {
+    "bill_id": "SD2926",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:54:01.414952Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD2926/metadata.json"
+  },
+  {
+    "bill_id": "SD2968",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:54:13.438320Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD2968/metadata.json"
+  },
+  {
+    "bill_id": "SD3039",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:51:24.347496Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD3039/metadata.json"
+  },
+  {
+    "bill_id": "SD3079",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:50:48.962190Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD3079/metadata.json"
+  },
+  {
+    "bill_id": "SD3180",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:54:47.545640Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD3180/metadata.json"
+  },
+  {
+    "bill_id": "SD3323",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:55:48.226611Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD3323/metadata.json"
+  },
+  {
+    "bill_id": "SD3605",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:53:40.187048Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD3605/metadata.json"
+  },
+  {
+    "bill_id": "SD3668",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:56:42.405699Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD3668/metadata.json"
+  },
+  {
+    "bill_id": "SD3964",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:55:50.862594Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD3964/metadata.json"
+  },
+  {
+    "bill_id": "SD4078",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:57:16.521670Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD4078/metadata.json"
+  },
+  {
+    "bill_id": "SD4236",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:54:16.537001Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD4236/metadata.json"
+  },
+  {
+    "bill_id": "SD4258",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:57:51.330852Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD4258/metadata.json"
+  },
+  {
+    "bill_id": "SD4264",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:55:04.032364Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD4264/metadata.json"
+  },
+  {
+    "bill_id": "SD4303",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:56:17.733686Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD4303/metadata.json"
+  },
+  {
+    "bill_id": "SD4372",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:56:58.371709Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD4372/metadata.json"
+  },
+  {
+    "bill_id": "SD4373",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:56:47.633026Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD4373/metadata.json"
+  },
+  {
+    "bill_id": "SD4416",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T08:31:36.084501Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD4416/metadata.json"
+  },
+  {
+    "bill_id": "SD4430",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T08:09:29.151248Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD4430/metadata.json"
+  },
+  {
+    "bill_id": "SD4448",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T08:17:48.904287Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD4448/metadata.json"
+  },
+  {
+    "bill_id": "SD490",
+    "reason": "no_text_layer",
+    "checked_at": "2026-12-30T03:51:34.691521Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD490/metadata.json"
+  },
+  {
+    "bill_id": "SD660",
+    "reason": "download_failed",
+    "checked_at": "2026-12-30T03:57:00.606352Z",
+    "metadata_file": "country:us/state:ma/sessions/194th/bills/SD660/metadata.json"
   }
 ]
